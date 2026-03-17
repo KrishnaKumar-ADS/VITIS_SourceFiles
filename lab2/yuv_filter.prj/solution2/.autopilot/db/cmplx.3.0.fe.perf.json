@@ -1,0 +1,56 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1 2 3",
+    "file": "yuv_filter.c",
+    "fileloc": 30,
+    "instructions": 14,
+    "name": "yuv_filter",
+    "total_instructions": 201
+  },
+  "1": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "yuv_filter.c",
+    "fileloc": 55,
+    "instructions": 63,
+    "loads": {
+      "L": 5
+    },
+    "name": "rgb2yuv",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 63
+  },
+  "2": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "yuv_filter.c",
+    "fileloc": 136,
+    "instructions": 51,
+    "loads": {
+      "L": 5
+    },
+    "name": "yuv_scale",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 51
+  },
+  "3": {
+    "basicblocks": 7,
+    "calls": "",
+    "file": "yuv_filter.c",
+    "fileloc": 93,
+    "instructions": 73,
+    "loads": {
+      "L": 5
+    },
+    "name": "yuv2rgb",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 73
+  }
+}

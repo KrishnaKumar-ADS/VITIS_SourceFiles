@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Messages>
+	<Message severity="INFO" prefix="[IMPL 213-8]" key="IMPL_8_1776" tag="" content="Exporting RTL as a Vivado IP." resolution=""/>
+	<Message severity="INFO" prefix="[IMPL 213-8]" key="IMPL_8_1773" tag="" content="Starting RTL evaluation using Vivado ..." resolution=""/>
+	<Message severity="ERROR" prefix="[HLS 200-478]" key="HLS 200-478" tag="" content="vivado returned an error" resolution=""/>
+	<Message severity="INFO" prefix="[HLS 200-111]" key="HLS_111_966" tag="RUNTIME" content="Finished Command export_design CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 91.28 seconds; current allocated memory: 9.855 MB." resolution=""/>
+</Messages>

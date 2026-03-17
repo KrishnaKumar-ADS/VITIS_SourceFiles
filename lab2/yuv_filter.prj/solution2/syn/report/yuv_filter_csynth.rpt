@@ -1,0 +1,233 @@
+
+
+================================================================
+== Vitis HLS Report for 'yuv_filter'
+================================================================
+* Date:           Sun Mar  8 19:54:48 2026
+
+* Version:        2023.1 (Build 3854077 on May  4 2023)
+* Project:        yuv_filter.prj
+* Solution:       solution2 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.271 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+------------+----------+------------+-----+------------+----------+
+    |   Latency (cycles)   |   Latency (absolute)  |     Interval     | Pipeline |
+    |   min   |     max    |    min   |     max    | min |     max    |   Type   |
+    +---------+------------+----------+------------+-----+------------+----------+
+    |       14|  4294836244|  0.140 us|  42.948 sec|    6|  4294836236|  dataflow|
+    +---------+------------+----------+------------+-----+------------+----------+
+
+    + Detail: 
+        * Instance: 
+        +---------------+------------+---------+------------+-----------+------------+-----+------------+---------+
+        |               |            |   Latency (cycles)   |   Latency (absolute)   |     Interval     | Pipeline|
+        |    Instance   |   Module   |   min   |     max    |    min    |     max    | min |     max    |   Type  |
+        +---------------+------------+---------+------------+-----------+------------+-----+------------+---------+
+        |rgb2yuv_U0     |rgb2yuv     |        4|  4294836235|  40.000 ns|  42.948 sec|    4|  4294836235|       no|
+        |entry_proc_U0  |entry_proc  |        0|           0|       0 ns|        0 ns|    0|           0|       no|
+        |yuv_scale_U0   |yuv_scale   |        5|  4294836232|  50.000 ns|  42.948 sec|    5|  4294836232|       no|
+        |yuv2rgb_U0     |yuv2rgb     |        5|  4294836235|  50.000 ns|  42.948 sec|    5|  4294836235|       no|
+        +---------------+------------+---------+------------+-----------+------------+-----+------------+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     12|    -|
+|FIFO             |    12288|    -|    1671|    968|    -|
+|Instance         |        -|   11|    1020|   1882|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|     18|    -|
+|Register         |        -|    -|       2|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |    12288|   11|    2693|   2880|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |     4388|    5|       2|      5|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +---------------+------------+---------+----+-----+-----+-----+
+    |    Instance   |   Module   | BRAM_18K| DSP|  FF | LUT | URAM|
+    +---------------+------------+---------+----+-----+-----+-----+
+    |entry_proc_U0  |entry_proc  |        0|   0|    3|   47|    0|
+    |rgb2yuv_U0     |rgb2yuv     |        0|   6|  423|  672|    0|
+    |yuv2rgb_U0     |yuv2rgb     |        0|   4|  388|  696|    0|
+    |yuv_scale_U0   |yuv_scale   |        0|   1|  206|  467|    0|
+    +---------------+------------+---------+----+-----+-----+-----+
+    |Total          |            |        0|  11| 1020| 1882|    0|
+    +---------------+------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +------------------------+---------+-----+----+-----+---------+-----+----------+
+    |          Name          | BRAM_18K|  FF | LUT| URAM|  Depth  | Bits| Size:D*B |
+    +------------------------+---------+-----+----+-----+---------+-----+----------+
+    |U_scale_c_U             |        0|   99|   0|    -|        3|    8|        24|
+    |V_scale_c_U             |        0|   99|   0|    -|        3|    8|        24|
+    |Y_scale_c_U             |        0|   99|   0|    -|        3|    8|        24|
+    |p_scale_channels_ch1_U  |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_scale_channels_ch2_U  |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_scale_channels_ch3_U  |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_scale_height_U        |        0|   99|   0|    -|        2|   16|        32|
+    |p_scale_width_U         |        0|   99|   0|    -|        2|   16|        32|
+    |p_yuv_channels_ch1_U    |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_yuv_channels_ch2_U    |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_yuv_channels_ch3_U    |     2048|  163|   0|    -|  2457600|    8|  19660800|
+    |p_yuv_height_U          |        0|   99|   0|    -|        2|   16|        32|
+    |p_yuv_width_U           |        0|   99|   0|    -|        2|   16|        32|
+    +------------------------+---------+-----+----+-----+---------+-----+----------+
+    |Total                   |    12288| 1671|   0|    0| 14745617|  136| 117965000|
+    +------------------------+---------+-----+----+-----+---------+-----+----------+
+
+    * Expression: 
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |          Variable Name         | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |ap_idle                         |       and|   0|  0|   2|           1|           1|
+    |ap_sync_ready                   |       and|   0|  0|   2|           1|           1|
+    |entry_proc_U0_ap_start          |       and|   0|  0|   2|           1|           1|
+    |rgb2yuv_U0_ap_start             |       and|   0|  0|   2|           1|           1|
+    |ap_sync_entry_proc_U0_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_rgb2yuv_U0_ap_ready     |        or|   0|  0|   2|           1|           1|
+    +--------------------------------+----------+----+---+----+------------+------------+
+    |Total                           |          |   0|  0|  12|           6|           6|
+    +--------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------------------+----+-----------+-----+-----------+
+    |                Name                | LUT| Input Size| Bits| Total Bits|
+    +------------------------------------+----+-----------+-----+-----------+
+    |ap_sync_reg_entry_proc_U0_ap_ready  |   9|          2|    1|          2|
+    |ap_sync_reg_rgb2yuv_U0_ap_ready     |   9|          2|    1|          2|
+    +------------------------------------+----+-----------+-----+-----------+
+    |Total                               |  18|          4|    2|          4|
+    +------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------+---+----+-----+-----------+
+    |                Name                | FF| LUT| Bits| Const Bits|
+    +------------------------------------+---+----+-----+-----------+
+    |ap_sync_reg_entry_proc_U0_ap_ready  |  1|   0|    1|          0|
+    |ap_sync_reg_rgb2yuv_U0_ap_ready     |  1|   0|    1|          0|
+    +------------------------------------+---+----+-----+-----------+
+    |Total                               |  2|   0|    2|          0|
+    +------------------------------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------+-----+-----+------------+------------------+--------------+
+|         RTL Ports         | Dir | Bits|  Protocol  |   Source Object  |    C Type    |
++---------------------------+-----+-----+------------+------------------+--------------+
+|in_channels_ch1_address0   |  out|   22|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_ce0        |  out|    1|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_d0         |  out|    8|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_q0         |   in|    8|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_we0        |  out|    1|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_address1   |  out|   22|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_ce1        |  out|    1|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_d1         |  out|    8|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_q1         |   in|    8|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch1_we1        |  out|    1|   ap_memory|   in_channels_ch1|         array|
+|in_channels_ch2_address0   |  out|   22|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_ce0        |  out|    1|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_d0         |  out|    8|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_q0         |   in|    8|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_we0        |  out|    1|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_address1   |  out|   22|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_ce1        |  out|    1|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_d1         |  out|    8|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_q1         |   in|    8|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch2_we1        |  out|    1|   ap_memory|   in_channels_ch2|         array|
+|in_channels_ch3_address0   |  out|   22|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_ce0        |  out|    1|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_d0         |  out|    8|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_q0         |   in|    8|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_we0        |  out|    1|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_address1   |  out|   22|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_ce1        |  out|    1|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_d1         |  out|    8|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_q1         |   in|    8|   ap_memory|   in_channels_ch3|         array|
+|in_channels_ch3_we1        |  out|    1|   ap_memory|   in_channels_ch3|         array|
+|in_width                   |   in|   16|     ap_none|          in_width|       pointer|
+|in_height                  |   in|   16|     ap_none|         in_height|       pointer|
+|out_channels_ch1_address0  |  out|   22|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_ce0       |  out|    1|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_d0        |  out|    8|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_q0        |   in|    8|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_we0       |  out|    1|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_address1  |  out|   22|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_ce1       |  out|    1|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_d1        |  out|    8|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_q1        |   in|    8|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch1_we1       |  out|    1|   ap_memory|  out_channels_ch1|         array|
+|out_channels_ch2_address0  |  out|   22|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_ce0       |  out|    1|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_d0        |  out|    8|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_q0        |   in|    8|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_we0       |  out|    1|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_address1  |  out|   22|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_ce1       |  out|    1|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_d1        |  out|    8|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_q1        |   in|    8|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch2_we1       |  out|    1|   ap_memory|  out_channels_ch2|         array|
+|out_channels_ch3_address0  |  out|   22|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_ce0       |  out|    1|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_d0        |  out|    8|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_q0        |   in|    8|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_we0       |  out|    1|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_address1  |  out|   22|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_ce1       |  out|    1|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_d1        |  out|    8|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_q1        |   in|    8|   ap_memory|  out_channels_ch3|         array|
+|out_channels_ch3_we1       |  out|    1|   ap_memory|  out_channels_ch3|         array|
+|out_width                  |  out|   16|      ap_vld|         out_width|       pointer|
+|out_width_ap_vld           |  out|    1|      ap_vld|         out_width|       pointer|
+|out_height                 |  out|   16|      ap_vld|        out_height|       pointer|
+|out_height_ap_vld          |  out|    1|      ap_vld|        out_height|       pointer|
+|Y_scale                    |   in|    8|     ap_none|           Y_scale|        scalar|
+|U_scale                    |   in|    8|     ap_none|           U_scale|        scalar|
+|V_scale                    |   in|    8|     ap_none|           V_scale|        scalar|
+|ap_clk                     |   in|    1|  ap_ctrl_hs|        yuv_filter|  return value|
+|ap_rst                     |   in|    1|  ap_ctrl_hs|        yuv_filter|  return value|
+|ap_start                   |   in|    1|  ap_ctrl_hs|        yuv_filter|  return value|
+|ap_done                    |  out|    1|  ap_ctrl_hs|        yuv_filter|  return value|
+|ap_ready                   |  out|    1|  ap_ctrl_hs|        yuv_filter|  return value|
+|ap_idle                    |  out|    1|  ap_ctrl_hs|        yuv_filter|  return value|
++---------------------------+-----+-----+------------+------------------+--------------+
+

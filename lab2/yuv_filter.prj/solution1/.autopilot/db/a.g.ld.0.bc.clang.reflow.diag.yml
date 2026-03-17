@@ -1,0 +1,78 @@
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+Function:        apatb_yuv_filter_ir
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            out
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+Function:        apatb_yuv_filter_ir
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            out_channels
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+Function:        apatb_yuv_filter_ir
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            in
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-disaggr
+Name:            DisaggrSucc
+Function:        apatb_yuv_filter_ir
+Args:            
+  - String:          'Disaggregating variable '''
+  - Name:            in_channels
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            AutoInline
+DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+Function:        yuv_filter
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          rgb2yuv
+    DebugLoc:        { File: yuv_filter.c, Line: 59, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          yuv_filter
+    DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            AutoInline
+DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+Function:        yuv_filter
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          yuv_scale
+    DebugLoc:        { File: yuv_filter.c, Line: 143, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          yuv_filter
+    DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            AutoInline
+DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+Function:        yuv_filter
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          yuv2rgb
+    DebugLoc:        { File: yuv_filter.c, Line: 97, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          yuv_filter
+    DebugLoc:        { File: yuv_filter.c, Line: 37, Column: 0 }
+  - String:          ''''
+...

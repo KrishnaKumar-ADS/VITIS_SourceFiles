@@ -1,0 +1,44 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "yuv_filter"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution1/directives.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "yuv_filter"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution1/csynth.tcl",
+    "sourceLine": 17,
+    "success": true
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "yuv_filter"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "DATAFLOW"
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl",
+    "sourceLine": 8,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 2,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "INLINE",
+      "option": [
+        {
+          "name": "off",
+          "value": ""
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl",
+    "sourceLine": 9,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "yuv_filter",
+    "id": 3,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "yuv_filter"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/csynth.tcl",
+    "sourceLine": 18,
+    "success": true
+  }
+]

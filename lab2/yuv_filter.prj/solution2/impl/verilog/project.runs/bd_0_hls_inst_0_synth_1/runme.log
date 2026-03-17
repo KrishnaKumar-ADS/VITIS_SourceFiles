@@ -1,0 +1,585 @@
+
+*** Running vivado
+    with args -log bd_0_hls_inst_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bd_0_hls_inst_0.tcl
+
+
+ECHO is off.
+ECHO is off.
+
+****** Vivado v2023.1 (64-bit)
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bd_0_hls_inst_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/amd/Vivado/2023.1/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: bd_0_hls_inst_0
+Command: synth_design -top bd_0_hls_inst_0 -part xc7z020clg400-1 -directive sdx_optimization_effort_high -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 4008
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1310.859 ; gain = 410.020
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bd_0_hls_inst_0' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/synth/bd_0_hls_inst_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_entry_proc' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_entry_proc.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_entry_proc' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_entry_proc.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_rgb2yuv' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_rgb2yuv.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.v:9]
+WARNING: [Synth 8-5974] attribute "use_dsp48" has been deprecated, please use "use_dsp" instead 
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_8s_15s_16_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_8s_15s_16_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_8s_16s_16_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8ns_8s_16s_16_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_flow_control_loop_pipe_sequential_init' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_flow_control_loop_pipe_sequential_init' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_flow_control_loop_pipe_sequential_init.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mul_16ns_16ns_32_1_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_16ns_16ns_32_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mul_16ns_16ns_32_1_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_16ns_16ns_32_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_rgb2yuv' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_rgb2yuv.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_yuv_scale' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv_scale.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mul_8ns_8ns_15_1_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_8ns_8ns_15_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mul_8ns_8ns_15_1_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_8ns_8ns_15_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_yuv_scale' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv_scale.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_yuv2rgb' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv2rgb.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.v:9]
+WARNING: [Synth 8-5974] attribute "use_dsp48" has been deprecated, please use "use_dsp" instead 
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mul_8s_9s_17_1_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_8s_9s_17_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mul_8s_9s_17_1_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mul_8s_9s_17_1_1.v:5]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8s_8s_17s_17_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8s_8s_17s_17_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8s_9ns_18s_18_4_1' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:49]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_mac_muladd_8s_9ns_18s_18_4_1' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:49]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_yuv2rgb' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_yuv2rgb.v:9]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w8_d3_S' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d3_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w8_d3_S_ShiftReg' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d3_S.v:120]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w8_d3_S_ShiftReg' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d3_S.v:120]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w8_d3_S' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d3_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w8_d2457600_A' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d2457600_A.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w8_d2457600_A_ram' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d2457600_A.v:169]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w8_d2457600_A_ram' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d2457600_A.v:169]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w8_d2457600_A' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w8_d2457600_A.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w16_d2_S' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w16_d2_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_fifo_w16_d2_S_ShiftReg' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w16_d2_S.v:120]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w16_d2_S_ShiftReg' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w16_d2_S.v:120]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_fifo_w16_d2_S' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_fifo_w16_d2_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_start_for_yuv_scale_U0' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv_scale_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_start_for_yuv_scale_U0_ShiftReg' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv_scale_U0.v:116]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_start_for_yuv_scale_U0_ShiftReg' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv_scale_U0.v:116]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_start_for_yuv_scale_U0' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv_scale_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_start_for_yuv2rgb_U0' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv2rgb_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'yuv_filter_start_for_yuv2rgb_U0_ShiftReg' [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv2rgb_U0.v:116]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_start_for_yuv2rgb_U0_ShiftReg' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv2rgb_U0.v:116]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter_start_for_yuv2rgb_U0' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_start_for_yuv2rgb_U0.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'yuv_filter' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'bd_0_hls_inst_0' (0#1) [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/synth/bd_0_hls_inst_0.v:53]
+WARNING: [Synth 8-7129] Port reset in module yuv_filter_start_for_yuv2rgb_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module yuv_filter_start_for_yuv_scale_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module yuv_filter_fifo_w16_d2_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module yuv_filter_fifo_w8_d3_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst in module yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst in module yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst in module yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[22] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[21] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[20] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[19] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[18] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[17] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[16] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[15] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[14] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[13] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[12] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[11] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[10] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[9] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[8] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[7] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[6] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[5] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[4] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[3] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[2] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[1] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_num_data_valid[0] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[22] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[21] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[20] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[19] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[18] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[17] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[16] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[15] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[14] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[13] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[12] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[11] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[10] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[9] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[8] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[7] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[6] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[5] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[4] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[3] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[2] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[1] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch1_fifo_cap[0] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[22] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[21] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[20] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[19] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[18] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[17] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[16] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[15] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[14] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[13] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[12] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[11] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[10] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[9] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[8] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[7] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[6] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[5] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[4] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[3] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[2] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[1] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_num_data_valid[0] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[22] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[21] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[20] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[19] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[18] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[17] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[16] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[15] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[14] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[13] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[12] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[11] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[10] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[9] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[8] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[7] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[6] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[5] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[4] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[3] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[2] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[1] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch2_fifo_cap[0] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+WARNING: [Synth 8-7129] Port in_channels_ch3_num_data_valid[22] in module yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1548.070 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/constraints/yuv_filter_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/constraints/yuv_filter_ooc.xdc] for cell 'inst'
+Parsing XDC File [D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1548.070 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.075 . Memory (MB): peak = 1548.070 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	   3 Input   23 Bit       Adders := 6     
+	   3 Input   22 Bit       Adders := 2     
+	   2 Input   22 Bit       Adders := 12    
+	   2 Input   19 Bit       Adders := 1     
+	   2 Input   18 Bit       Adders := 2     
+	   3 Input   16 Bit       Adders := 1     
+	   4 Input   16 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 6     
+	   3 Input   15 Bit       Adders := 1     
+	   3 Input   14 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 6     
+	   2 Input    2 Bit       Adders := 10    
++---XORs : 
+	   2 Input      8 Bit         XORs := 4     
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               32 Bit    Registers := 5     
+	               23 Bit    Registers := 6     
+	               22 Bit    Registers := 16    
+	               19 Bit    Registers := 1     
+	               18 Bit    Registers := 9     
+	               16 Bit    Registers := 17    
+	               14 Bit    Registers := 2     
+	                8 Bit    Registers := 37    
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 4     
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 97    
++---RAMs : 
+	           19199K Bit	(2457599 X 8 bit)          RAMs := 6     
++---Muxes : 
+	   2 Input   22 Bit        Muxes := 24    
+	   2 Input   16 Bit        Muxes := 8     
+	   2 Input    8 Bit        Muxes := 3     
+	   6 Input    4 Bit        Muxes := 2     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 12    
+	   2 Input    1 Bit        Muxes := 102   
+	   3 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg' and it is trimmed from '44' to '16' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg' and it is trimmed from '44' to '15' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/m_reg_reg' and it is trimmed from '43' to '15' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg' and it is trimmed from '44' to '16' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg' and it is trimmed from '44' to '15' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/m_reg_reg' and it is trimmed from '43' to '15' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg' and it is trimmed from '44' to '13' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/m_reg_reg' and it is trimmed from '43' to '13' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/m_reg_reg' and it is trimmed from '43' to '16' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/m_reg_reg' and it is trimmed from '43' to '16' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/a_reg_reg' and it is trimmed from '25' to '15' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.v:33]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/a_reg_reg' and it is trimmed from '25' to '13' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.v:33]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/a_reg_reg' and it is trimmed from '25' to '16' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.v:33]
+DSP Report: Generating DSP bound_reg_109_reg, operation Mode is: (A*B)'.
+DSP Report: register bound_reg_109_reg is absorbed into DSP bound_reg_109_reg.
+DSP Report: operator mul_16ns_16ns_32_1_1_U25/tmp_product is absorbed into DSP bound_reg_109_reg.
+DSP Report: Generating DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg, operation Mode is: (C'+(A2*(B:0x19)')')'.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/b_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/a_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/m_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/m is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_5ns_8ns_13_4_1_U9/yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1_DSP48_2_U/p_reg_reg.
+DSP Report: Generating DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg, operation Mode is: (C:0x80)+(A2*(B:0x3ffda)')'.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/b_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/a_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/m_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/m is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/p_reg_reg.
+DSP Report: Generating DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg, operation Mode is: (C+(A2*(B:0x3ffb6)')')'.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/b_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/a_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/m_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/m is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/p_reg_reg.
+DSP Report: Generating DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg, operation Mode is: (C:0x80)+(A2*(B:0x7a)')'.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/b_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7s_8ns_15_4_1_U7/yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1_DSP48_0_U/a_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/m_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/m is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_7ns_8ns_15_4_1_U8/yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1_DSP48_1_U/p_reg_reg.
+DSP Report: Generating DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg, operation Mode is: (C+(A2*(B:0x3ffa2)')')'.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/b_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_15s_16_4_1_U10/yuv_filter_mac_muladd_8ns_8s_15s_16_4_1_DSP48_3_U/a_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: register grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/m_reg_reg is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: operator grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/m is absorbed into DSP grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72/mac_muladd_8ns_8s_16s_16_4_1_U11/yuv_filter_mac_muladd_8ns_8s_16s_16_4_1_DSP48_4_U/p_reg_reg.
+DSP Report: Generating DSP bound_reg_153_reg, operation Mode is: (A2*B2)'.
+DSP Report: register bound_reg_153_reg is absorbed into DSP bound_reg_153_reg.
+DSP Report: register bound_reg_153_reg is absorbed into DSP bound_reg_153_reg.
+DSP Report: register bound_reg_153_reg is absorbed into DSP bound_reg_153_reg.
+DSP Report: operator mul_16ns_16ns_32_1_1_U51/tmp_product is absorbed into DSP bound_reg_153_reg.
+DSP Report: Generating DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg, operation Mode is: (A2*B'')'.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg.
+DSP Report: operator grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/mul_8ns_8ns_15_1_1_U37/tmp_product is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln_reg_265_reg.
+DSP Report: Generating DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg, operation Mode is: (A2*B'')'.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg.
+DSP Report: operator grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/mul_8ns_8ns_15_1_1_U38/tmp_product is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln1_reg_270_reg.
+DSP Report: Generating DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg, operation Mode is: (A2*B'')'.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg.
+DSP Report: register grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg.
+DSP Report: operator grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/mul_8ns_8ns_15_1_1_U39/tmp_product is absorbed into DSP grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96/trunc_ln2_reg_275_reg.
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg' and it is trimmed from '44' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/m_reg_reg' and it is trimmed from '43' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg' and it is trimmed from '44' to '17' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg' and it is trimmed from '43' to '17' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg' and it is trimmed from '44' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:41]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/m_reg_reg' and it is trimmed from '43' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:34]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/a_reg_reg' and it is trimmed from '25' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.v:33]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/a_reg_reg' and it is trimmed from '25' to '17' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_8s_8s_17s_17_4_1.v:33]
+WARNING: [Synth 8-3936] Found unconnected internal register 'grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/a_reg_reg' and it is trimmed from '25' to '18' bits. [d:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/72e8/hdl/verilog/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.v:33]
+DSP Report: Generating DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg, operation Mode is: (C:0x80)+((A:0x12a)'*B2)'.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/b_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/m_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/m is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_9s_9ns_8ns_18_4_1_U66/yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1_DSP48_5_U/p_reg_reg.
+DSP Report: Generating DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg, operation Mode is: (PCIN+((A:0x199)'*B2)')'.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/a_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/b_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/m_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/m is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_9ns_18s_18_4_1_U68/yuv_filter_mac_muladd_8s_9ns_18s_18_4_1_DSP48_7_U/p_reg_reg.
+DSP Report: Generating DSP bound_reg_113_reg, operation Mode is: (A2*B2)'.
+DSP Report: register bound_reg_113_reg is absorbed into DSP bound_reg_113_reg.
+DSP Report: register bound_reg_113_reg is absorbed into DSP bound_reg_113_reg.
+DSP Report: register bound_reg_113_reg is absorbed into DSP bound_reg_113_reg.
+DSP Report: operator mul_16ns_16ns_32_1_1_U81/tmp_product is absorbed into DSP bound_reg_113_reg.
+DSP Report: Generating DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg, operation Mode is: ((A:0x3fffff9c)'*B2)'.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/a_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/b_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/m_reg_reg.
+DSP Report: Generating DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg, operation Mode is: (PCIN+(A:0x3fffff30)*B2)'.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/E_reg_672_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg.
+DSP Report: register grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg.
+DSP Report: operator grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mul_8s_9s_17_1_1_U65/tmp_product is absorbed into DSP grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72/mac_muladd_8s_8s_17s_17_4_1_U67/yuv_filter_mac_muladd_8s_8s_17s_17_4_1_DSP48_6_U/p_reg_reg.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__0) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_1__6) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__0) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_2__6) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__0) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__6) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__0) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__6) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__0) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__1) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__2) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__3) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__4) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__5) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__6) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__7) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__8) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__9) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__10) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__11) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__12) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__13) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__14) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__7) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__8) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__9) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__10) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__11) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__12) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__13) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__14) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__15) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__16) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__17) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__18) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__19) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__20) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__21) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__22) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__23) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__24) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__25) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__26) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__27) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__28) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__29) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__30) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__7) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__8) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__9) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__10) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__11) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__12) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__13) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_3__14) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__15) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__16) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__17) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__18) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__19) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__20) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__21) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_4__22) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__31) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__32) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__33) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__34) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__35) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__36) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__37) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__38) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__39) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__40) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__41) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+WARNING: [Synth 8-3332] Sequential element (U_yuv_filter_fifo_w8_d2457600_A_ram/mem_reg_mux_sel_a_pos_5__42) is unused and will be removed from module yuv_filter_fifo_w8_d2457600_A.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1548.070 ; gain = 647.230
+---------------------------------------------------------------------------------
+ERROR: [Synth 8-5834] Design needs 7200 RAMB18 which is more than device capacity of 280
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |BUF           |    36|
+|2     |DSP48E1       |    15|
+|3     |GATE_2        |   255|
+|5     |GATE_2_14_OR  |  1277|
+|6     |GATE_2_1_NOR  |   586|
+|7     |GATE_2        |   190|
+|9     |GATE_2_6_XOR  |   481|
+|10    |GATE_2_7_NAND |   974|
+|11    |GATE_2_8_AND  |  1112|
+|12    |GATE_2_9_XNOR |    22|
+|13    |INV           |   387|
+|14    |MUX1          |  1883|
+|15    |MUXCY         |     5|
+|16    |MUXCY_L       |   730|
+|17    |RAMB36E1      |  3600|
+|18    |SRL16E        |    24|
+|19    |XORCY         |   680|
+|20    |FD            |   132|
+|21    |FDE           |   476|
+|22    |FDR           |   174|
+|23    |FDRE          |   472|
+|24    |FDS           |     3|
+|25    |FDSE          |    40|
++------+--------------+------+
+
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:23 . Memory (MB): peak = 1548.070 ; gain = 647.230
+INFO: [Common 17-83] Releasing license: Synthesis
+97 Infos, 226 Warnings, 0 Critical Warnings and 2 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Vivado Synthesis failed
+INFO: [Common 17-206] Exiting Vivado at Tue Mar 10 12:06:02 2026...

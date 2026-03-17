@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdfg:DBCdfg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:cdfg="http://www.autoesl.com/DBCdfg" timeStamp="1772979889034">
+  <ports id="1" name="in_channels_ch1" type="PortType" originalName="in.channels.ch1" coreName="RAM" coreId="1702129162" bitwidth="8" iftype="IfTypeRegister" arraysize="2457600">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="2" name="in_channels_ch2" type="PortType" originalName="in.channels.ch2" coreName="RAM" coreId="544433525" bitwidth="8" iftype="IfTypeRegister" arraysize="2457600">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="3" name="in_channels_ch3" type="PortType" originalName="in.channels.ch3" coreName="RAM" coreId="570451809" bitwidth="8" iftype="IfTypeRegister" arraysize="2457600">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="4" name="in_width" type="PortType" originalName="in.width" coreId="1702129263" bitwidth="16">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="5" name="in_height" type="PortType" originalName="in.height" coreId="1635147636" bitwidth="16">
+    <dataOutputObjs>call</dataOutputObjs>
+  </ports>
+  <ports id="6" name="out_channels_ch1" type="PortType" originalName="out.channels.ch1" coreName="RAM" coreId="1702129263" bitwidth="8" direction="DirOut" iftype="IfTypeRegister" arraysize="2457600">
+    <dataInputObjs>call</dataInputObjs>
+  </ports>
+  <ports id="7" name="out_channels_ch2" type="PortType" originalName="out.channels.ch2" coreName="RAM" coreId="10" bitwidth="8" direction="DirOut" iftype="IfTypeRegister" arraysize="2457600">
+    <dataInputObjs>call</dataInputObjs>
+  </ports>
+  <ports id="8" name="out_channels_ch3" type="PortType" originalName="out.channels.ch3" coreName="RAM" coreId="1702129263" bitwidth="8" direction="DirOut" iftype="IfTypeRegister" arraysize="2457600">
+    <dataInputObjs>call</dataInputObjs>
+  </ports>
+  <ports id="9" name="out_width" type="PortType" originalName="out.width" coreId="1144791102" bitwidth="16" direction="DirOut">
+    <dataInputObjs>call</dataInputObjs>
+  </ports>
+  <ports id="10" name="out_height" type="PortType" originalName="out.height" coreId="543519343" bitwidth="16" direction="DirOut">
+    <dataInputObjs>call</dataInputObjs>
+  </ports>
+  <ports id="11" name="Y_scale" type="PortType" originalName="Y_scale" coreId="543519343" bitwidth="8">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="12" name="U_scale" type="PortType" originalName="U_scale" coreId="1702129263" bitwidth="8">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <ports id="13" name="V_scale" type="PortType" originalName="V_scale" coreId="1702129263" bitwidth="8">
+    <dataOutputObjs>read</dataOutputObjs>
+  </ports>
+  <edges id="104" source_obj="//@ports.12" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.0"/>
+  <edges id="106" source_obj="//@ports.11" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.1"/>
+  <edges id="108" source_obj="//@ports.10" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.2"/>
+  <edges id="125" source_obj="//@regions.0/@basic_blocks.0/@node_objs.2" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="126" source_obj="//@regions.0/@basic_blocks.0/@node_objs.9" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="127" source_obj="//@regions.0/@basic_blocks.0/@node_objs.1" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="128" source_obj="//@regions.0/@basic_blocks.0/@node_objs.8" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="129" source_obj="//@regions.0/@basic_blocks.0/@node_objs.0" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="130" source_obj="//@regions.0/@basic_blocks.0/@node_objs.7" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.16"/>
+  <edges id="133" source_obj="//@ports.0" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="134" source_obj="//@ports.1" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="135" source_obj="//@ports.2" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="136" source_obj="//@ports.3" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="137" source_obj="//@ports.4" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="138" source_obj="//@regions.0/@basic_blocks.0/@node_objs.10" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="139" source_obj="//@regions.0/@basic_blocks.0/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="140" source_obj="//@regions.0/@basic_blocks.0/@node_objs.12" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="141" source_obj="//@regions.0/@basic_blocks.0/@node_objs.6" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="142" source_obj="//@regions.0/@basic_blocks.0/@node_objs.5" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.17"/>
+  <edges id="145" source_obj="//@regions.0/@basic_blocks.0/@node_objs.10" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="146" source_obj="//@regions.0/@basic_blocks.0/@node_objs.11" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="147" source_obj="//@regions.0/@basic_blocks.0/@node_objs.12" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="148" source_obj="//@regions.0/@basic_blocks.0/@node_objs.6" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="149" source_obj="//@regions.0/@basic_blocks.0/@node_objs.5" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="150" source_obj="//@regions.0/@basic_blocks.0/@node_objs.13" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="151" source_obj="//@regions.0/@basic_blocks.0/@node_objs.14" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="152" source_obj="//@regions.0/@basic_blocks.0/@node_objs.15" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="153" source_obj="//@regions.0/@basic_blocks.0/@node_objs.4" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="154" source_obj="//@regions.0/@basic_blocks.0/@node_objs.3" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="155" source_obj="//@regions.0/@basic_blocks.0/@node_objs.9" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="156" source_obj="//@regions.0/@basic_blocks.0/@node_objs.8" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="157" source_obj="//@regions.0/@basic_blocks.0/@node_objs.7" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="160" source_obj="//@regions.0/@basic_blocks.0/@node_objs.13" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="161" source_obj="//@regions.0/@basic_blocks.0/@node_objs.14" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="162" source_obj="//@regions.0/@basic_blocks.0/@node_objs.15" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="163" source_obj="//@regions.0/@basic_blocks.0/@node_objs.4" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="164" source_obj="//@regions.0/@basic_blocks.0/@node_objs.3" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="165" source_obj="//@regions.0/@basic_blocks.0/@node_objs.19" sink_obj="//@ports.5"/>
+  <edges id="166" source_obj="//@regions.0/@basic_blocks.0/@node_objs.19" sink_obj="//@ports.6"/>
+  <edges id="167" source_obj="//@regions.0/@basic_blocks.0/@node_objs.19" sink_obj="//@ports.7"/>
+  <edges id="168" source_obj="//@regions.0/@basic_blocks.0/@node_objs.19" sink_obj="//@ports.8"/>
+  <edges id="169" source_obj="//@regions.0/@basic_blocks.0/@node_objs.19" sink_obj="//@ports.9"/>
+  <edges id="1018" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.18" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <edges id="1019" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.17" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="1020" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.16" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="1021" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.16" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.18"/>
+  <edges id="1022" edge_type="VirtEdge" source_obj="//@regions.0/@basic_blocks.0/@node_objs.18" sink_obj="//@regions.0/@basic_blocks.0/@node_objs.19"/>
+  <regions anchor_node="-1" region_type="16" typeName="Dataflow" iiViolation="" id="322" RegionName="yuv_filter">
+    <basic_blocks id="101" name="yuv_filter" type="BlockType">
+      <node_objs xsi:type="cdfg:CdfgNode" id="14" name="V_scale_read" coreId="0" bitwidth="8" opcode="read" nodeLabel="1.0" m_display="0" m_topoIndex="15" m_clusterGroupNumber="-1">
+        <dataInputObjs>V_scale</dataInputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="15" name="U_scale_read" coreId="0" bitwidth="8" opcode="read" nodeLabel="1.0" m_display="0" m_topoIndex="16" m_clusterGroupNumber="-1">
+        <dataInputObjs>U_scale</dataInputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="16" name="Y_scale_read" coreId="0" bitwidth="8" opcode="read" nodeLabel="1.0" m_display="0" m_topoIndex="17" m_clusterGroupNumber="-1">
+        <dataInputObjs>Y_scale</dataInputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="17" name="p_scale_height" lineNumber="44" originalName="_scale.height" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_scale_height_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="16" opcode="alloca" m_display="0" m_topoIndex="1" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="44" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="18" name="p_scale_width" lineNumber="44" originalName="_scale.width" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_scale_width_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="16" opcode="alloca" m_display="0" m_topoIndex="2" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="44" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="19" name="p_yuv_height" lineNumber="43" originalName="_yuv.height" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_yuv_height_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="16" opcode="alloca" m_display="0" m_topoIndex="3" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="43" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="20" name="p_yuv_width" lineNumber="43" originalName="_yuv.width" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_yuv_width_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="16" opcode="alloca" m_display="0" m_topoIndex="4" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="43" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="21" name="V_scale_c" lineNumber="8" fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" fileDirectory="../." rtlName="V_scale_c_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="5" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" linenumber="8" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="24" name="U_scale_c" lineNumber="8" fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" fileDirectory="../." rtlName="U_scale_c_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="6" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" linenumber="8" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="27" name="Y_scale_c" lineNumber="8" fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" fileDirectory="../." rtlName="Y_scale_c_U" coreName="FIFO_SRL" implIndex="srl" control="no" opType="fifo" coreId="81" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="7" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" linenumber="8" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="58" name="p_yuv_channels_ch1" lineNumber="43" originalName="_yuv.channels.ch1" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_yuv_channels_ch1_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="8" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="43" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="61" name="p_yuv_channels_ch2" lineNumber="43" originalName="_yuv.channels.ch2" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_yuv_channels_ch2_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="9" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="43" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="64" name="p_yuv_channels_ch3" lineNumber="43" originalName="_yuv.channels.ch3" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_yuv_channels_ch3_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="10" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="43" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="67" name="p_scale_channels_ch1" lineNumber="44" originalName="_scale.channels.ch1" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_scale_channels_ch1_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="11" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="44" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="70" name="p_scale_channels_ch2" lineNumber="44" originalName="_scale.channels.ch2" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_scale_channels_ch2_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="12" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="44" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="73" name="p_scale_channels_ch3" lineNumber="44" originalName="_scale.channels.ch3" fileName="yuv_filter.c" fileDirectory="../." rtlName="p_scale_channels_ch3_U" coreName="FIFO" implIndex="memory" control="no" opType="fifo" coreId="78" bitwidth="8" opcode="alloca" m_display="0" m_topoIndex="13" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="44" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataOutputObjs>call</dataOutputObjs>
+        <dataOutputObjs>call</dataOutputObjs>
+        <constName>empty</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="76" name="_ln8" lineNumber="8" fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" fileDirectory="../." rtlName="entry_proc_U0" coreId="0" opcode="call" nodeLabel="1.0" m_display="0" m_delay="3.63" m_topoIndex="18" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl" linenumber="8" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataInputObjs>read</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>read</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <constName>entry_proc</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="77" name="_ln49" lineNumber="49" fileName="yuv_filter.c" fileDirectory="../." rtlName="rgb2yuv_U0" coreId="0" opcode="call" nodeLatency="1" m_display="0" m_delay="5.58" m_topoIndex="14" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="49" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataInputObjs>in_channels_ch1</dataInputObjs>
+        <dataInputObjs>in_channels_ch2</dataInputObjs>
+        <dataInputObjs>in_channels_ch3</dataInputObjs>
+        <dataInputObjs>in_width</dataInputObjs>
+        <dataInputObjs>in_height</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <constName>rgb2yuv</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="88" name="_ln50" lineNumber="50" fileName="yuv_filter.c" fileDirectory="../." rtlName="yuv_scale_U0" coreId="0" opcode="call" nodeLabel="2.0" nodeLatency="1" m_display="0" m_topoIndex="19" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="50" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <constName>yuv_scale</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="99" name="_ln51" lineNumber="51" fileName="yuv_filter.c" fileDirectory="../." rtlName="yuv2rgb_U0" coreId="0" opcode="call" nodeLabel="4.0" nodeLatency="1" m_display="0" m_topoIndex="20" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="51" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataInputObjs>alloca</dataInputObjs>
+        <dataOutputObjs>out_channels_ch1</dataOutputObjs>
+        <dataOutputObjs>out_channels_ch2</dataOutputObjs>
+        <dataOutputObjs>out_channels_ch3</dataOutputObjs>
+        <dataOutputObjs>out_width</dataOutputObjs>
+        <dataOutputObjs>out_height</dataOutputObjs>
+        <constName>yuv2rgb</constName>
+      </node_objs>
+      <node_objs xsi:type="cdfg:CdfgNode" id="100" name="_ln52" lineNumber="52" fileName="yuv_filter.c" fileDirectory="../." coreId="2753938832" opcode="ret" nodeLabel="5.0" m_display="0" m_topoIndex="21" m_clusterGroupNumber="-1">
+        <inlineStackInfo fileName="yuv_filter.c" linenumber="52" fileDirectory="D:\amd\Vitis_HLS\2023.1\lab2"/>
+      </node_objs>
+      <fileValidLineNumbers fileName="yuv_filter.c">
+        <validLinenumbers>44</validLinenumbers>
+        <validLinenumbers>43</validLinenumbers>
+        <validLinenumbers>49</validLinenumbers>
+        <validLinenumbers>50</validLinenumbers>
+        <validLinenumbers>51</validLinenumbers>
+        <validLinenumbers>52</validLinenumbers>
+      </fileValidLineNumbers>
+      <fileValidLineNumbers fileName="D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl">
+        <validLinenumbers>8</validLinenumbers>
+      </fileValidLineNumbers>
+    </basic_blocks>
+  </regions>
+  <ScheduleInfo time="0"/>
+  <ScheduleInfo time="1"/>
+  <ScheduleInfo time="2"/>
+  <ScheduleInfo time="3"/>
+  <ScheduleInfo time="4"/>
+  <ScheduleInfo time="5"/>
+  <regnodes realName="p_scale_width_reg_256">
+    <nodeIds>18</nodeIds>
+  </regnodes>
+  <regnodes realName="p_scale_channels_ch2_reg_316">
+    <nodeIds>70</nodeIds>
+  </regnodes>
+  <regnodes realName="p_yuv_channels_ch3_reg_304">
+    <nodeIds>64</nodeIds>
+  </regnodes>
+  <regnodes realName="U_scale_c_reg_280">
+    <nodeIds>24</nodeIds>
+  </regnodes>
+  <regnodes realName="p_yuv_height_reg_262">
+    <nodeIds>19</nodeIds>
+  </regnodes>
+  <regnodes realName="V_scale_c_reg_274">
+    <nodeIds>21</nodeIds>
+  </regnodes>
+  <regnodes realName="p_yuv_channels_ch1_reg_292">
+    <nodeIds>58</nodeIds>
+  </regnodes>
+  <regnodes realName="p_yuv_width_reg_268">
+    <nodeIds>20</nodeIds>
+  </regnodes>
+  <regnodes realName="p_scale_channels_ch3_reg_322">
+    <nodeIds>73</nodeIds>
+  </regnodes>
+  <regnodes realName="p_scale_channels_ch1_reg_310">
+    <nodeIds>67</nodeIds>
+  </regnodes>
+  <regnodes realName="Y_scale_c_reg_286">
+    <nodeIds>27</nodeIds>
+  </regnodes>
+  <regnodes realName="p_yuv_channels_ch2_reg_298">
+    <nodeIds>61</nodeIds>
+  </regnodes>
+  <regnodes realName="p_scale_height_reg_250">
+    <nodeIds>17</nodeIds>
+  </regnodes>
+  <expressionNodes realName="p_scale_channels_ch1_fu_152">
+    <nodeIds>67</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_yuv_channels_ch1_fu_140">
+    <nodeIds>58</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_scale_channels_ch2_fu_156">
+    <nodeIds>70</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_scale_width_fu_116">
+    <nodeIds>18</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_yuv_channels_ch2_fu_144">
+    <nodeIds>61</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_yuv_width_fu_124">
+    <nodeIds>20</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_scale_channels_ch3_fu_160">
+    <nodeIds>73</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_yuv_height_fu_120">
+    <nodeIds>19</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="V_scale_c_fu_128">
+    <nodeIds>21</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="Y_scale_c_fu_136">
+    <nodeIds>27</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_scale_height_fu_112">
+    <nodeIds>17</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="U_scale_c_fu_132">
+    <nodeIds>24</nodeIds>
+  </expressionNodes>
+  <expressionNodes realName="p_yuv_channels_ch3_fu_148">
+    <nodeIds>64</nodeIds>
+  </expressionNodes>
+  <moduleNodes realName="grp_rgb2yuv_fu_182">
+    <nodeIds>77</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="call_ln8_entry_proc_fu_201">
+    <nodeIds>76</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_yuv2rgb_fu_231">
+    <nodeIds>99</nodeIds>
+  </moduleNodes>
+  <moduleNodes realName="grp_yuv_scale_fu_214">
+    <nodeIds>88</nodeIds>
+  </moduleNodes>
+  <ioNodes realName="V_scale_read_read_fu_164">
+    <nodeIds>14</nodeIds>
+  </ioNodes>
+  <ioNodes realName="U_scale_read_read_fu_170">
+    <nodeIds>15</nodeIds>
+  </ioNodes>
+  <ioNodes realName="Y_scale_read_read_fu_176">
+    <nodeIds>16</nodeIds>
+  </ioNodes>
+  <ioPorts name="U_scale">
+    <contents name="read">
+      <nodeIds>15</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="V_scale">
+    <contents name="read">
+      <nodeIds>14</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="Y_scale">
+    <contents name="read">
+      <nodeIds>16</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="in_height">
+    <contents name="call">
+      <nodeIds>77</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="in_width">
+    <contents name="call">
+      <nodeIds>77</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="out_height">
+    <contents name="call">
+      <nodeIds>99</nodeIds>
+    </contents>
+  </ioPorts>
+  <ioPorts name="out_width">
+    <contents name="call">
+      <nodeIds>99</nodeIds>
+    </contents>
+  </ioPorts>
+  <fsm>
+    <states id="1">
+      <operations id="17" stage="1" latency="1"/>
+      <operations id="18" stage="1" latency="1"/>
+      <operations id="19" stage="1" latency="1"/>
+      <operations id="20" stage="1" latency="1"/>
+      <operations id="21" stage="1" latency="1"/>
+      <operations id="24" stage="1" latency="1"/>
+      <operations id="27" stage="1" latency="1"/>
+      <operations id="58" stage="1" latency="1"/>
+      <operations id="61" stage="1" latency="1"/>
+      <operations id="64" stage="1" latency="1"/>
+      <operations id="67" stage="1" latency="1"/>
+      <operations id="70" stage="1" latency="1"/>
+      <operations id="73" stage="1" latency="1"/>
+      <operations id="77" stage="2" latency="2"/>
+    </states>
+    <states id="2">
+      <operations id="14" stage="1" latency="1"/>
+      <operations id="15" stage="1" latency="1"/>
+      <operations id="16" stage="1" latency="1"/>
+      <operations id="76" stage="1" latency="1"/>
+      <operations id="77" stage="1" latency="2"/>
+    </states>
+    <states id="3">
+      <operations id="88" stage="2" latency="2"/>
+    </states>
+    <states id="4">
+      <operations id="88" stage="1" latency="2"/>
+    </states>
+    <states id="5">
+      <operations id="99" stage="2" latency="2"/>
+    </states>
+    <states id="6">
+      <operations id="22" stage="1" latency="1"/>
+      <operations id="23" stage="1" latency="1"/>
+      <operations id="25" stage="1" latency="1"/>
+      <operations id="26" stage="1" latency="1"/>
+      <operations id="28" stage="1" latency="1"/>
+      <operations id="29" stage="1" latency="1"/>
+      <operations id="30" stage="1" latency="1"/>
+      <operations id="31" stage="1" latency="1"/>
+      <operations id="32" stage="1" latency="1"/>
+      <operations id="33" stage="1" latency="1"/>
+      <operations id="34" stage="1" latency="1"/>
+      <operations id="35" stage="1" latency="1"/>
+      <operations id="36" stage="1" latency="1"/>
+      <operations id="37" stage="1" latency="1"/>
+      <operations id="38" stage="1" latency="1"/>
+      <operations id="39" stage="1" latency="1"/>
+      <operations id="40" stage="1" latency="1"/>
+      <operations id="41" stage="1" latency="1"/>
+      <operations id="42" stage="1" latency="1"/>
+      <operations id="43" stage="1" latency="1"/>
+      <operations id="44" stage="1" latency="1"/>
+      <operations id="45" stage="1" latency="1"/>
+      <operations id="46" stage="1" latency="1"/>
+      <operations id="47" stage="1" latency="1"/>
+      <operations id="48" stage="1" latency="1"/>
+      <operations id="49" stage="1" latency="1"/>
+      <operations id="50" stage="1" latency="1"/>
+      <operations id="51" stage="1" latency="1"/>
+      <operations id="52" stage="1" latency="1"/>
+      <operations id="53" stage="1" latency="1"/>
+      <operations id="54" stage="1" latency="1"/>
+      <operations id="55" stage="1" latency="1"/>
+      <operations id="56" stage="1" latency="1"/>
+      <operations id="57" stage="1" latency="1"/>
+      <operations id="59" stage="1" latency="1"/>
+      <operations id="60" stage="1" latency="1"/>
+      <operations id="62" stage="1" latency="1"/>
+      <operations id="63" stage="1" latency="1"/>
+      <operations id="65" stage="1" latency="1"/>
+      <operations id="66" stage="1" latency="1"/>
+      <operations id="68" stage="1" latency="1"/>
+      <operations id="69" stage="1" latency="1"/>
+      <operations id="71" stage="1" latency="1"/>
+      <operations id="72" stage="1" latency="1"/>
+      <operations id="74" stage="1" latency="1"/>
+      <operations id="75" stage="1" latency="1"/>
+      <operations id="78" stage="1" latency="1"/>
+      <operations id="79" stage="1" latency="1"/>
+      <operations id="80" stage="1" latency="1"/>
+      <operations id="81" stage="1" latency="1"/>
+      <operations id="82" stage="1" latency="1"/>
+      <operations id="83" stage="1" latency="1"/>
+      <operations id="84" stage="1" latency="1"/>
+      <operations id="85" stage="1" latency="1"/>
+      <operations id="86" stage="1" latency="1"/>
+      <operations id="87" stage="1" latency="1"/>
+      <operations id="89" stage="1" latency="1"/>
+      <operations id="90" stage="1" latency="1"/>
+      <operations id="91" stage="1" latency="1"/>
+      <operations id="92" stage="1" latency="1"/>
+      <operations id="93" stage="1" latency="1"/>
+      <operations id="94" stage="1" latency="1"/>
+      <operations id="95" stage="1" latency="1"/>
+      <operations id="96" stage="1" latency="1"/>
+      <operations id="97" stage="1" latency="1"/>
+      <operations id="98" stage="1" latency="1"/>
+      <operations id="99" stage="1" latency="2"/>
+      <operations id="100" stage="1" latency="1"/>
+    </states>
+    <transitions inState="1" outState="2">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="2" outState="3">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="3" outState="4">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="4" outState="5">
+      <condition id="-1"/>
+    </transitions>
+    <transitions inState="5" outState="6">
+      <condition id="-1"/>
+    </transitions>
+  </fsm>
+  <CFGRegionsRoot>
+    <cfgRegions mId="1" mTag="yuv_filter" mII="-1" mDepth="-1" mMinTripCount="-1" mMaxTripCount="-1" mMinLatency="14" mMaxLatency="-131052" mIsDfPipe="true">
+      <basicBlocks>101</basicBlocks>
+      <mDfPipe allPipePinInst="//@CFGRegionsRoot/@cfgRegions.0/@mDfPipe/@processe_list.0/@pins.0/@inst //@CFGRegionsRoot/@cfgRegions.0/@mDfPipe/@processe_list.1/@pins.0/@inst //@CFGRegionsRoot/@cfgRegions.0/@mDfPipe/@processe_list.3/@pins.0/@inst //@CFGRegionsRoot/@cfgRegions.0/@mDfPipe/@channel_list.0/@sink.0/@inst">
+        <processe_list name="entry_proc_U0" ssdmobj_id="76">
+          <pins>
+            <port name="Y_scale" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_117" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </pins>
+          <pins>
+            <port name="U_scale" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_118" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </pins>
+          <pins>
+            <port name="V_scale" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_119" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </pins>
+        </processe_list>
+        <processe_list name="rgb2yuv_U0" ssdmobj_id="77">
+          <pins>
+            <port name="in_channels_ch1" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_107" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </pins>
+          <pins>
+            <port name="in_channels_ch2" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_108" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </pins>
+          <pins>
+            <port name="in_channels_ch3" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_109" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </pins>
+          <pins>
+            <port name="in_width" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_110" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </pins>
+          <pins>
+            <port name="in_height" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_111" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </pins>
+        </processe_list>
+        <processe_list name="yuv_scale_U0" ssdmobj_id="88"/>
+        <processe_list name="yuv2rgb_U0" ssdmobj_id="99">
+          <pins>
+            <port name="out_channels_ch1" dir="DirOut" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_112" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </pins>
+          <pins>
+            <port name="out_channels_ch2" dir="DirOut" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_113" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </pins>
+          <pins>
+            <port name="out_channels_ch3" dir="DirOut" type="MEMType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_114" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </pins>
+          <pins>
+            <port name="out_width" dir="DirOut" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_115" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </pins>
+          <pins>
+            <port name="out_height" dir="DirOut" type="SIOType" need_hs="true" top_port_object_id="" top_port_object_id_reference="_116" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </pins>
+        </processe_list>
+        <channel_list depth="3" bitwidth="8" suggested_type="2" suggested_depth="3" name="Y_scale_c" ssdmobj_id="27">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="3" bitwidth="8" suggested_type="2" suggested_depth="3" name="U_scale_c" ssdmobj_id="24">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="3" bitwidth="8" suggested_type="2" suggested_depth="3" name="V_scale_c" ssdmobj_id="21">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="entry_proc_U0" ssdmobj_id="76" object_id="_123"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_yuv_channels_ch1" ssdmobj_id="58">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_yuv_channels_ch2" ssdmobj_id="61">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_yuv_channels_ch3" ssdmobj_id="64">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2" bitwidth="16" suggested_type="0" suggested_depth="2" name="p_yuv_width" ssdmobj_id="20">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2" bitwidth="16" suggested_type="0" suggested_depth="2" name="p_yuv_height" ssdmobj_id="19">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="rgb2yuv_U0" ssdmobj_id="77" object_id="_131"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_scale_channels_ch1" ssdmobj_id="67">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_scale_channels_ch2" ssdmobj_id="70">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2457600" bitwidth="8" suggested_type="0" suggested_depth="2457600" name="p_scale_channels_ch3" ssdmobj_id="73">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2" bitwidth="16" suggested_type="0" suggested_depth="2" name="p_scale_width" ssdmobj_id="18">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </sink>
+        </channel_list>
+        <channel_list depth="2" bitwidth="16" suggested_type="0" suggested_depth="2" name="p_scale_height" ssdmobj_id="17">
+          <source>
+            <port name="in" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv_scale_U0" ssdmobj_id="88" object_id="_158"/>
+          </source>
+          <sink>
+            <port name="out" dir="DirOut" type="SIOType" top_port_object_id="" top_port_object_id_reference="" chan_object_id="" chan_object_id_reference=""/>
+            <inst name="yuv2rgb_U0" ssdmobj_id="99" object_id="_144"/>
+          </sink>
+        </channel_list>
+      </mDfPipe>
+    </cfgRegions>
+  </CFGRegionsRoot>
+</cdfg:DBCdfg>

@@ -1,0 +1,4 @@
+<pragmas>
+<pragma file="yuv_filter.c" line="9" pragmaType="inline" parentfunction="yuv_filter" off="1" region="0" recursive="0"/>
+<pragma file="yuv_filter.c" line="8" pragmaType="dataflow" parentfunction="yuv_filter" disable_start_propagation="0"/>
+</pragmas>

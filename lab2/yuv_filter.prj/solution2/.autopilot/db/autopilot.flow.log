@@ -1,0 +1,1410 @@
+INFO-FLOW: Workspace D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2 opened at Sun Mar 08 19:54:39 +0530 2026
+Execute     ap_set_clock -name default -period 10 -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+Execute     set_part xc7z020-clg400-1 
+Execute       create_platform xc7z020-clg400-1 -board  
+DBG:HLSDevice: Trying to load device library: D:/amd/Vitis_HLS/2023.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: D:/amd/Vivado/2023.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+Command       create_platform done; 0.592 sec.
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 0.694 sec.
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1464@%s config_dataflow -default_channel=fifo 
+INFO: [HLS 200-1464] Running solution command: config_dataflow -default_channel=fifo
+Execute     config_dataflow -default_channel=fifo 
+INFO: [XFORM 203-701] Set the default channel type in dataflow to FIFO.
+Command   open_solution done; 0.792 sec.
+Execute   set_part xc7z020-clg400-1 
+INFO: [HLS 200-1510] Running: set_part xc7z020-clg400-1 
+Execute     create_platform xc7z020-clg400-1 -board  
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info 
+Execute     config_compile -quiet -complex-mul-dsp=0 
+Command   set_part done; 0.114 sec.
+Execute   create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+Execute   config_dataflow -default_channel fifo 
+INFO: [HLS 200-1510] Running: config_dataflow -default_channel fifo 
+INFO: [XFORM 203-701] Set the default channel type in dataflow to FIFO.
+Execute   source ./yuv_filter.prj/solution2/directives.tcl 
+INFO: [HLS 200-1510] Running: source ./yuv_filter.prj/solution2/directives.tcl
+Execute     set_directive_top -name yuv_filter yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_top -name yuv_filter yuv_filter 
+Execute     set_directive_dataflow yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_dataflow yuv_filter 
+Execute     set_directive_inline -off yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_inline -off yuv_filter 
+Execute   csynth_design 
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO-FLOW: Running SLX 'csynth' proc: ::SLX::run_csynth
+Execute     elaborate -effort=medium -skip_syncheck=0 -keep_printf=0 -skip_cdt=0 -skip_transform=0 -ng=0 -g=0 -opt_fp=0 -from_csynth_design=1 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.116 seconds; current allocated memory: 107.840 MB.
+Execute       set_directive_top yuv_filter -name=yuv_filter 
+Execute       source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute         source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/try/try.tcl 
+INFO: [HLS 200-10] Analyzing design file 'yuv_filter.c' ... 
+INFO-FLOW: Compiling one TU...
+INFO-FLOW: Handling yuv_filter.c as C
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+INFO-FLOW: Running: GCC PP 39
+INFO-FLOW: Source preprocessing
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang yuv_filter.c -foptimization-record-file=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.c.clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll -mllvm -pass-remarks=reflow|pasta|unroll|inline -fno-limit-debug-info --sysroot D:/amd/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt -fhls -fno-exceptions -insert-hls-directive=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/all.directive.json -E -fno-math-errno -c -emit-llvm -mllvm -disable-llvm-optzns -Werror=implicit-function-declaration -Werror=implicit-hls-streams -Werror=return-type -Wpragmas -Wunused-parameter -Wdump-hls-pragmas -Wno-error=dump-hls-pragmas -std=gnu99 -fgnu89-inline -target fpga64-xilinx-mingw32 -D__VITIS_HLS__ -DAESL_SYN -D__SYNTHESIS__ -D__HLS_SYN__ -I D:/amd/Vitis_HLS/2023.1/common/technology/autopilot -I D:/amd/Vitis_HLS/2023.1/common/technology/autopilot/ap_sysc -include etc/autopilot_ssdm_op.h -D__DSP48E1__ -I /usr/include/x86_64-linux-gnu -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c {-hls-platform-db-name=D:/amd/Vitis_HLS/2023.1/common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.c.clang.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.c.clang.err.log
+INFO-FLOW: Done: GCC PP 39 time: 0.2 seconds per iteration
+INFO-FLOW: Source syntax check for synthesis
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll -mllvm -pass-remarks=reflow|pasta|unroll|inline -fsyntax-only -fhls -target fpga64-xilinx-linux-gnu D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c {-hls-platform-db-name=D:/amd/Vitis_HLS/2023.1/common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/clang.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/clang.err.log
+Execute       clang_tidy xilinx-systemc-detector -desc systemc-detector D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c std=gnu99 -target fpga  -directive=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/.systemc_flag 
+INFO-FLOW: exec D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-systemc-detector -import-directive=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/.systemc_flag -fix-errors D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c -- -std=gnu99 -target fpga -fhls -ferror-limit=0
+INFO-FLOW: Running: clang-tidy CDT preprocess 39
+Execute       clang_tidy xilinx-directive2pragma -desc directive2pragma D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c std=gnu99 -target fpga  -directive=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/all.directive.json 
+INFO-FLOW: exec D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-directive2pragma -import-directive=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/all.directive.json -fix-errors D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c -- -std=gnu99 -target fpga -fhls -ferror-limit=0
+INFO-FLOW: Done: clang-tidy CDT preprocess 39 time: 0.1 seconds per iteration
+INFO-FLOW: Calling xilinx-label-all-loops ... 
+INFO-FLOW: Calling xilinx-aggregate-on-hls-vector ... 
+Execute       clang_tidy -errorcheck -desc loop-label xilinx-label-all-loops,xilinx-aggregate-on-hls-vector,,xilinx-warn-mayneed-no-ctor-attribute D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c std=gnu99 -target fpga  
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang-tidy -export-fixes=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang-tidy.loop-label.diag.yml -header-filter=.* --checks=-*,xilinx-label-all-loops,xilinx-aggregate-on-hls-vector,,xilinx-warn-mayneed-no-ctor-attribute -fix-errors D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c -- -std=gnu99 -target fpga -fhls -ferror-limit=0 > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang-tidy.loop-label.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang-tidy.loop-label.err.log
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/xilinx-dataflow-lawyer -export-fixes=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.xilinx-dataflow-lawyer.diag.yml D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c -- -std=gnu99 -target fpga -fhls -ferror-limit=0 -fstrict-dataflow > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.xilinx-dataflow-lawyer.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.xilinx-dataflow-lawyer.err.log
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+INFO-FLOW: compiling source code to llvm bc
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll -mllvm -pass-remarks=reflow|pasta|unroll|inline -fno-limit-debug-info -fhls -flto -fno-exceptions -Wno-error=c++11-narrowing D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c -fno-math-errno -c -emit-llvm -mllvm -disable-llvm-optzns -Werror=implicit-function-declaration -Werror=implicit-hls-streams -Werror=return-type -Wpragmas -Wunused-parameter -Wdump-hls-pragmas -Wno-error=dump-hls-pragmas -std=gnu99 -fgnu89-inline -target fpga64-xilinx-linux-gnu -D__VITIS_HLS__ -DAESL_SYN -D__SYNTHESIS__ -D__HLS_SYN__ -I D:/amd/Vitis_HLS/2023.1/common/technology/autopilot -I D:/amd/Vitis_HLS/2023.1/common/technology/autopilot/ap_sysc -include etc/autopilot_ssdm_op.h -D__DSP48E1__ -g -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.bc {-hls-platform-db-name=D:/amd/Vitis_HLS/2023.1/common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.pp.0.c.clang.err.log
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.757 seconds; current allocated memory: 108.934 MB.
+INFO-FLOW: Linking Debug ...
+INFO-FLOW: Linking dut bc code.
+Execute       run_link_or_opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc -args  "D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.g.bc"  
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/llvm-link D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.g.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc.llvm-link.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc.llvm-link.err.log
+INFO-FLOW: 
+Execute       run_link_or_opt -opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc -args D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc -reflow-lower-math-intrinsics 
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc.opt.diag.yml D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc -reflow-lower-math-intrinsics -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc.opt.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc.opt.err.log
+INFO-FLOW: 
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+INFO-FLOW: Linking math bc lib
+Execute       run_link_or_opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc -args D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc -only-needed D:/amd/Vitis_HLS/2023.1/win64/lib/libhlsm_39.bc D:/amd/Vitis_HLS/2023.1/win64/lib/libhlsmc++_39.bc 
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/llvm-link D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.1.lower.bc -only-needed D:/amd/Vitis_HLS/2023.1/win64/lib/libhlsm_39.bc D:/amd/Vitis_HLS/2023.1/win64/lib/libhlsmc++_39.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.err.log
+INFO-FLOW: 
+Command       run_link_or_opt done; 1.506 sec.
+Execute       run_link_or_opt -opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc -args D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=yuv_filter -reflow-float-conversion 
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc.opt.diag.yml D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=yuv_filter -reflow-float-conversion -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc.opt.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc.opt.err.log
+INFO-FLOW: 
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+Command       run_link_or_opt done; 0.688 sec.
+Execute       run_link_or_opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc -args D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc -only-needed D:/amd/Vitis_HLS/2023.1/win64/lib/libfloatconversion_39.bc 
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/llvm-link D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.3.fpc.bc -only-needed D:/amd/Vitis_HLS/2023.1/win64/lib/libfloatconversion_39.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.err.log
+INFO-FLOW: 
+Execute       run_link_or_opt -opt -out D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc -args D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc -reflow-globaldce -hls-top-function-name=yuv_filter 
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc.opt.diag.yml D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.4.m2.bc -reflow-globaldce -hls-top-function-name=yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc.opt.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc.opt.err.log
+INFO-FLOW: 
+INFO-FLOW: Running: gen_design_size_report post-opt
+INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds per iteration
+Execute       send_msg_by_id INFO @200-777@%s Vivado 
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+Execute       is_m_axi_addr64 
+INFO-FLOW: Doing LTO.
+INFO-FLOW: run_clang exec: D:/amd/Vitis_HLS/2023.1/win64/tools/clang-3.9-csynth/bin/clang -foptimization-record-file=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc.clang.reflow.diag.yml -mllvm -pass-remarks-missed=reflow|pasta|unroll -mllvm -pass-remarks=reflow|pasta|unroll|inline -fhls -mllvm -hls-top-function-name=yuv_filter -mllvm -hls-db-dir -mllvm D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -emit-llvm -c -target fpga64-xilinx-none -mllvm -xcl-xmlinfo=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/kernel.internal.xml -mllvm -top-io-mapping-info=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/top-io-fe.xml -mllvm -hls-bitcode-version=3.1 -mllvm -reflow-enable-slave-interface-default-setting=true -mllvm -gen-kernel-xml=false -mllvm -default-maxi-offset=slave -mllvm -maxi-latency=0 -mllvm -hls-maxi-data-size-in-bits=8 -mllvm -hls-maxi-max-data-size-in-bits=1024 -mllvm -hls-max-widen-size-in-bits=0 -mllvm -xcl-kernel-max-mem-ports=0 -mllvm -maxi-read-trans=16 -mllvm -maxi-write-trans=16 -mllvm -maxi-read-burst-len=16 -mllvm -maxi-write-burst-len=16 -mllvm -reflow-enable-saxi-64bits=0 -mllvm -reflow-basic-block-instr-threshold=200000 -mllvm -reflow-auto-pipeline-threshold=64 -mllvm -reflow-enable-maxi-auto-id-channel=0 -mllvm -enable-fp-thr=0 -mllvm -reflow-bdd-simplify-threshold=1024 -mllvm -reflow-fanout-threshold=16 -mllvm -assume-maxi-align=1 -mllvm -reflow-pipeline-style-llvm-setting=2 -mllvm -reflow-enable-dataflow-strict-mode-checking=1 -ftime-report -mllvm -time-passes -mllvm -reflow-auto-array-partition-mode=default -mllvm -reflow-enable-auto-array-partition=true -mllvm -reflow-enable-auto-parallel-performance-driven=true -mllvm -reflow-enable-partition-for-automation=true -mllvm -reflow-aggregate-bitwidth-threshold=4096 -mllvm -reflow-reserved-saxilite-registers=1024 -mllvm -reflow-assume-no-address-wrap=true -mllvm -reflow-enable-occurrence-inference=true -mllvm -hls -mllvm -disable-inlined-alloca-merging=true -mllvm -default-clock-period=10 -x ir D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.5.gdce.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.lto.bc {-hls-platform-db-name=D:/amd/Vitis_HLS/2023.1/common/technology\xilinx/common/platform.db} -hls-platform-name=zynq_slow -device-resource-info=BRAM_280.000000_DSP_220.000000_FF_106400.000000_LUT_53200.000000_SLICE_13300.000000_URAM_0.000000 -device-name-info=xc7z020clg400-1 > D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc.clang.reflow.out.log 2> D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.ld.0.bc.clang.reflow.err.log
+Execute       source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/yaml/yaml.tcl 
+INFO: [HLS 214-210] Disaggregating variable 'out'
+INFO: [HLS 214-210] Disaggregating variable 'out_channels'
+INFO: [HLS 214-210] Disaggregating variable 'in'
+INFO: [HLS 214-210] Disaggregating variable 'in_channels'
+INFO-FLOW: DBG:PUTS: copy_raw_kernel_xml ap_link_39: kernel.xml not generated: D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/kernel.internal.xml
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 2.748 seconds; current allocated memory: 110.156 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 110.156 MB.
+Execute       opt_and_import_c a -opt_level=2 -skip_syncheck=0 -ng=0 -keep_printf=0 
+Execute         cleanup_all_models 
+INFO: [HLS 200-10] Starting code transformations ...
+INFO-FLOW: Running Standard Transforms...
+Execute         transform -hls -share-std-xform -demangle-name -inline-byval-memcpy -always-inline -promote-dbg-pointer -interface-preproc -mem2reg -scalarrepl -mem2reg -keep-read-access -instcombine -dce -promote-dbg-pointer -bitop-raise -loop-simplify -indvarspre -indvars -loop-simplify -xunroll -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -simplifycfg -mem2reg -globalopt -global-constprop -deadargelim -instcombine -simplifycfg -scalarrepl -instcombine -reassociate -licm -simplifycfg -loop-simplify -indvars -instcombine -simplifycfg -mem2reg -loop-simplify -indvars -instcombine -gvn -gvn -instcombine -adce -break-crit-edges -simplifycfg -loop-delete -global-array-opt -dce -dse -adce -find-syn-modules -top yuv_filter -deadargelim -mem2reg -instcombine -dce -presyn-prepare -auto-rom-infer -interface-preproc -syn-check -check-rec-only -find-region -simplifycfg -func-extr -function-inline -globaldce -mem2reg -instcombine -dce -gvn -globaldce -adce -adse -constprop -instcombine -bit-constprop -instcombine -dce -simplifycfg -bitop-raise -simplifycfg -dce -loop-delete -reassociate -globalopt -global-privatize -mem2reg -dce -global-constprop -pointer-simplify -constprop -dce -auto-shift-reg-idiom -promote-dbg-pointer -norm-name D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.0.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.1.bc -f -phase std-opt 
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.044 seconds; current allocated memory: 115.418 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO-FLOW: Checking Synthesizability 1/2..
+Execute         transform -hls -syn-check -check-rec-only -scalarrepl -norm-name -dce -mem2reg -instcombine -directive-preproc -mem2reg -dse -dce -auto-rom-infer -dce -pag -array-normalize -instcombine -dce -array-seg-normalize -instcombine -dce -data-pack -instcombine -dce -inst-simplify -array-flatten -instcombine -dce -array-burst -dce -deadargelim -promote-global-argument -simplifycfg -mem2reg -globaldce -dce -deadargelim -dce -instcombine -function-inline -globaldce -dce -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -dse -adse -instcombine -ptrLegalization -simplifycfg -dce -instcombine -pointer-simplify -ptrArgReplace -dce -instcombine -resolve-double-ptr -scalarrepl -norm-name -dce -mem2reg -instcombine -ptrLegalization -simplifycfg -deadargelim -instcombine -dce -inst-simplify -directive-preproc -mem2reg -dse -dce -globaldce D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.1.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.2.prechk.bc -f 
+INFO-FLOW: Checking Synthesizability 2/2..
+Execute         transform -syn-check D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.2.prechk.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.2.bc -f -phase syn-check 
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 117.457 MB.
+INFO-FLOW: Compiler optimizing ...
+INFO-FLOW: Share syncheck's 1.bc for syn flow: copy D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.g.1.bc to D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.1.bc
+INFO-FLOW: Presyn 1...
+Execute         transform -hls -tmp D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -interface-port-rename -directive-preproc -mem2reg -dse -dce -scalarrepl -norm-name -deadargelim -mem2reg -instcombine -dce -simplifycfg -auto-rom-infer -dce -resource-proc -clib-intrinsic-prepare -dce -func-buffer -dce -pag -array-normalize -func-legal -instcombine -gvn -constprop -dce -simplifycfg -mem2reg -globaldce -resolve-double-ptr -dce -deadargelim -dce -instcombine -ptrArgReplace -mem2reg -dce -array-seg-normalize -deadargelim -instcombine -dce -directive-preproc -mem2reg -dse -dce -pointer-simplify -dce -port-alignment -dce -interface-preproc -data-pack -instcombine -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -loop-simplify -indvars -instcombine -gvn -loop-simplify -mem2reg -dce -find-region -instcombine -auto-loop-pipeline -inst-simplify -interface-preproc -cfgopt -instcombine -indvars -auto-loop-unroll -loop-simplify -loop-bound -xunroll -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -clean-region -attach-range -gvn -inst-simplify -constprop -simplifycfg -dce -pointer-simplify -dce -globalopt -constprop -dce -array-promote -scalar-auto-dep-elim -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -instcombine -dce -array-transform-check -array-reshape -instcombine -simplifycfg -dce -ptrArgReplace -deadargelim -mem2reg -instcombine -simplifycfg -dce -indvars -loop-simplify -loop-bound -xunroll -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -duplicate-dataflow-processes -globaldce -instcombine -array-partition -prepare-dynamic-array-partition -instcombine -simplifycfg -dce -ptrArgReplace -global-constprop -deadargelim -mem2reg -func-legal -dce -global-constprop -deadargelim -mem2reg -simplifycfg -dce -merge-param -deadargelim -globalopt -constprop -dce -array-promote -scalar-auto-dep-elim -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -mem-intrinsic-preproc -dce -global-internalize -global-privatize -mem2reg -globaldce -promote-global-argument -ptrArgReplace -mem2reg -dce -globalopt -mergereturn -simplify-global-access -mem2reg -dce -pointer-simplify -dce -functionattrs -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -dce -norm-name -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -accesses-merge -function-inline -complex-op-raise -inst-simplify -globaldce -func-legal -dce -loop-bound -arraycheck -bitwidthmin2 -bitwidthmin2 -on-by-dataflow -loop-delete -instcombine -simplifycfg -globaldce -dce -gvn -deadargelim -dce -loop-simplify -clean-region -simplifycfg -propagate-stable-arguments -loop-stream -instcombine -simplifycfg -dce -globaldce -duplicate-dataflow-processes -stream-intrinsic-preproc -dce -check-ap-stream -loop-simplify -eliminate-keepreads -extract-dataflow-in-loop -loop-simplify -dce -gvn -deadargelim -dse -duplicate-dataflow-processes -check-dataflow-syntax -legalize-stream-variable -globaldce -legalize-global -extract-subproc -dce -dead-channel-elimination -canonicalize-gep -globaldce -dce -gvn -hls-dead-arg-elim -deadargelim -directive-preproc -canonicalize-dataflow -dce -globaldce -scalar-preprocessing -scalar-propagation2 -deadargelim -globaldce -mem2reg -check-dataflow-channels -function-stream -dce -globaldce -prop-fifo-spec -internal-stream-gen -canonicalize-gep -globaldce -dce -gvn -deadargelim -mergereturn -indvars -loop-simplify -instcombine -array-stream -array-seg-normalize -array-partition -func-legal -instcombine -simplifycfg -dce -bundle-memfifo-ops -deadargelim -directive-preproc -mem2reg -dse -dce -group-axi-access -licm -simplifycfg -dce -loop-delete -hls-display -norm-name D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.1.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.1.tmp.bc -f 
+INFO: [XFORM 203-510] Pipelining loop 'YUV_SCALE_LOOP_Y' (yuv_filter.c:158) in function 'yuv_scale' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'YUV2RGB_LOOP_Y' (yuv_filter.c:118) in function 'yuv2rgb' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'RGB2YUV_LOOP_Y' (yuv_filter.c:78) in function 'rgb2yuv' automatically.
+INFO: [XFORM 203-712] Applying dataflow to function 'yuv_filter' (yuv_filter.c:8:1), detected/extracted 4 process function(s): 
+	 'entry_proc'
+	 'rgb2yuv'
+	 'yuv_scale'
+	 'yuv2rgb'.
+WARNING: [XFORM 203-124] Array  '_scale.channels.ch3' (yuv_filter.c:44): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+WARNING: [XFORM 203-124] Array  '_scale.channels.ch2' (yuv_filter.c:44): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+WARNING: [XFORM 203-124] Array  '_scale.channels.ch1' (yuv_filter.c:44): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+WARNING: [XFORM 203-124] Array  '_yuv.channels.ch3' (yuv_filter.c:43): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+WARNING: [XFORM 203-124] Array  '_yuv.channels.ch2' (yuv_filter.c:43): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+WARNING: [XFORM 203-124] Array  '_yuv.channels.ch1' (yuv_filter.c:43): may have improper streaming access(es), possible reasons: (1) some entries are accessed more than once; (2) some entries are not used; (3) the entries are not accessed in sequential order.
+Command         transform done; 0.149 sec.
+INFO-FLOW: Presyn 2...
+Execute         transform -hls -keep-callgraph -scalarrepl -mem2reg -port-alignment -attach-range -dce -pipe-mux-gen -indvars -loop-bound -inst-simplify -instcombine -dce -merge-array-access -mem2reg -dce -clean-region -mergereturn -if-conv -instcombine -dce -constprop -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -scalarrepl -mem2reg -global-constprop -deadargelim -deadargelim -instcombine -dce -simplifycfg -ptrArgReplace -mem2reg -function-inline -globaldce -mem2reg -instcombine -dce -expr-balance -instcombine -dce -bitwidthmin2 -bitwidthmin2 -interface-preproc -directive-preproc -inst-rectify -instcombine -dce -functionattrs -constprop -instcombine -bit-constprop -simplify-global-access -globalopt -globaldce -inst-simplify -instcombine -elimdeaddata -dce -loop-delete -simplifycfg -loop-simplify -barrier -norm-name D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.1.tmp.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.2.bc -f -phase presyn 
+INFO: [XFORM 203-11] Balancing expressions in function 'rgb2yuv' (yuv_filter.c:60:7)...3 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.199 seconds; current allocated memory: 140.137 MB.
+INFO-FLOW: Building ssdm...
+Execute         transform -hls -auto-function-inline -globaldce -ptrArgReplace -mem2reg -dce -reset-lda -loop-simplify -indvars -aggr-aa -licm -loop-dep -loop-bound -licm -loop-simplify -loop-sink-hoist -flattenloopnest -array-flatten -gvn -instcombine -dce -array-map -dce -func-legal -gvn -adce -instcombine -cfgopt -simplifycfg-lite -loop-simplify -array-burst -promote-global-argument -dce -array-seg-normalize -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -gvn -gvn -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -dse -adse -adce -licm -inst-simplify -dce -globaldce -instcombine -array-stream -eliminate-keepreads -instcombine -dce -deadargelim -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -mem2reg -norm-name -mem2reg -instcombine -dse -adse -adce -ptrLegalization -dce -auto-rom-infer -array-flatten -dce -instcombine -check-doubleptr -loop-rot -constprop -cfgopt -simplifycfg-lite -loop-simplify -indvars -pointer-simplify -dce -loop-bound -loop-simplify -loop-preproc -constprop -global-constprop -gvn -mem2reg -instcombine -dce -loop-bound -loop-merge -dce -deadargelim -dce -canonicalize-dataflow -dce -deadargelim -globaldce -mem2reg -bram-byte-enable -load-elim -read-loop-dep -loop-simplify -loop-extract-inner -directive-preproc -bitwidthmin2 -bitwidthmin2 -read-loop-dep -interface-preproc -directive-preproc -interface-gen -bram-byte-enable-spec-prop -deadargelim -inst-simplify -dce -gvn -mem2reg -instcombine -dce -adse -loop-bound -instcombine -cfgopt -simplifycfg-lite -loop-simplify -clean-region -io-protocol -find-region -mem2reg -bitop-raise -complex-op-raise -inst-simplify -inst-rectify -instcombine -adce -deadargelim -float-op-raise -loop-simplify -phi-opt -bitop-raise -cfgopt -simplifycfg-lite -strip-dead-prototypes -interface-lower -bitop-lower -intrinsic-lower -auto-function-inline -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -inst-simplify -simplifycfg-lite -loop-simplify -mergereturn -inst-simplify -inst-rectify -globaldce -dce -load-elim -bitop-lower -float-op-raise -fma-raise -loop-rewind -pointer-simplify -dce -cfgopt -dce -loop-bound -loop-dep -read-loop-dep -dce -dyn-mem-reuse -dce -recurrence-min -dce -share-scalar-alloca -deadargelim -dce -check-stream -norm-name -legalize -validate-dataflow -inst-clarity -bitwidth -dce -dump-loop-dep-to-ir -check-all-ssdm -dump-complexity-metric -cdfg-build D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.2.bc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/a.o.3.bc -f -phase build-ssdm 
+INFO: [XFORM 203-541] Flattening a loop nest 'YUV_SCALE_LOOP_X' (yuv_filter.c:155:4) in function 'yuv_scale'.
+INFO: [XFORM 203-541] Flattening a loop nest 'YUV2RGB_LOOP_X' (yuv_filter.c:115:4) in function 'yuv2rgb'.
+INFO: [XFORM 203-541] Flattening a loop nest 'RGB2YUV_LOOP_X' (yuv_filter.c:75:4) in function 'rgb2yuv'.
+Execute           auto_get_db
+Command         transform done; 0.126 sec.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.128 seconds; current allocated memory: 196.934 MB.
+INFO-FLOW: Finish building internal data model.
+Command       opt_and_import_c done; 0.408 sec.
+Command     elaborate done; 3.957 sec.
+Execute     ap_eval exec zip -j D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/dut.hcp $dbDir/a.o.3.bc $dbDir/${topname}.rtl_wrap.cfg.tcl $dbDir/apatb_${topname}.cpp $dbDir/apatb_${topname}_util.cpp $dbDir/apatb_${topname}_ir.ll $dbDir/mapper_${topname}.cpp $dbDir/top-io-fe.xml $dbDir/kernel.internal.xml $workdir/../hls.app 
+Execute     autosyn -from_csynth_design=1 
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO-FLOW: Synthesizing C/C++ design ...
+INFO: [HLS 200-10] Synthesizing 'yuv_filter' ...
+Execute       ap_set_top_model yuv_filter 
+Execute       get_model_list yuv_filter -filter all-wo-channel -topdown 
+Execute       preproc_iomode -model yuv_filter 
+Execute       preproc_iomode -model yuv2rgb 
+Execute       preproc_iomode -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       preproc_iomode -model yuv_scale 
+Execute       preproc_iomode -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       preproc_iomode -model rgb2yuv 
+Execute       preproc_iomode -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       preproc_iomode -model entry_proc 
+Execute       get_model_list yuv_filter -filter all-wo-channel 
+INFO-FLOW: Model list for configure: entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO-FLOW: Configuring Module : entry_proc ...
+Execute       set_default_model entry_proc 
+Execute       apply_spec_resource_limit entry_proc 
+INFO-FLOW: Configuring Module : rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y ...
+Execute       set_default_model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       apply_spec_resource_limit rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+INFO-FLOW: Configuring Module : rgb2yuv ...
+Execute       set_default_model rgb2yuv 
+Execute       apply_spec_resource_limit rgb2yuv 
+INFO-FLOW: Configuring Module : yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y ...
+Execute       set_default_model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       apply_spec_resource_limit yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+INFO-FLOW: Configuring Module : yuv_scale ...
+Execute       set_default_model yuv_scale 
+Execute       apply_spec_resource_limit yuv_scale 
+INFO-FLOW: Configuring Module : yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y ...
+Execute       set_default_model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       apply_spec_resource_limit yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+INFO-FLOW: Configuring Module : yuv2rgb ...
+Execute       set_default_model yuv2rgb 
+Execute       apply_spec_resource_limit yuv2rgb 
+INFO-FLOW: Configuring Module : yuv_filter ...
+Execute       set_default_model yuv_filter 
+Execute       apply_spec_resource_limit yuv_filter 
+INFO-FLOW: Model list for preprocess: entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO-FLOW: Preprocessing Module: entry_proc ...
+Execute       set_default_model entry_proc 
+Execute       cdfg_preprocess -model entry_proc 
+Execute       rtl_gen_preprocess entry_proc 
+INFO-FLOW: Preprocessing Module: rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y ...
+Execute       set_default_model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       cdfg_preprocess -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       rtl_gen_preprocess rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+INFO-FLOW: Preprocessing Module: rgb2yuv ...
+Execute       set_default_model rgb2yuv 
+Execute       cdfg_preprocess -model rgb2yuv 
+Execute       rtl_gen_preprocess rgb2yuv 
+INFO-FLOW: Preprocessing Module: yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y ...
+Execute       set_default_model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       cdfg_preprocess -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       rtl_gen_preprocess yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+INFO-FLOW: Preprocessing Module: yuv_scale ...
+Execute       set_default_model yuv_scale 
+Execute       cdfg_preprocess -model yuv_scale 
+Execute       rtl_gen_preprocess yuv_scale 
+INFO-FLOW: Preprocessing Module: yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y ...
+Execute       set_default_model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       cdfg_preprocess -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       rtl_gen_preprocess yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+INFO-FLOW: Preprocessing Module: yuv2rgb ...
+Execute       set_default_model yuv2rgb 
+Execute       cdfg_preprocess -model yuv2rgb 
+Execute       rtl_gen_preprocess yuv2rgb 
+INFO-FLOW: Preprocessing Module: yuv_filter ...
+Execute       set_default_model yuv_filter 
+Execute       cdfg_preprocess -model yuv_filter 
+Execute       rtl_gen_preprocess yuv_filter 
+INFO-FLOW: Model list for synthesis: entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model entry_proc 
+Execute       schedule -model entry_proc 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.149 seconds; current allocated memory: 200.230 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.sched.adb -f 
+INFO-FLOW: Finish scheduling entry_proc.
+Execute       set_default_model entry_proc 
+Execute       bind -model entry_proc 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.058 seconds; current allocated memory: 201.375 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.bind.adb -f 
+INFO-FLOW: Finish binding entry_proc.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       schedule -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln85) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln85_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln84) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln84_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln83) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 9, loop 'RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y'
+INFO: [SCHED 204-11] Finished scheduling.
+Command       schedule done; 0.182 sec.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.218 seconds; current allocated memory: 203.340 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.sched.adb -f 
+INFO-FLOW: Finish scheduling rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.
+Execute       set_default_model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       bind -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.131 seconds; current allocated memory: 203.777 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.bind.adb -f 
+INFO-FLOW: Finish binding rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'rgb2yuv' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model rgb2yuv 
+Execute       schedule -model rgb2yuv 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.104 seconds; current allocated memory: 204.023 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.sched.adb -f 
+INFO-FLOW: Finish scheduling rgb2yuv.
+Execute       set_default_model rgb2yuv 
+Execute       bind -model rgb2yuv 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.075 seconds; current allocated memory: 204.141 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.bind.adb -f 
+INFO-FLOW: Finish binding rgb2yuv.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       schedule -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, loop 'YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.129 seconds; current allocated memory: 204.715 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.sched.adb -f 
+INFO-FLOW: Finish scheduling yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.
+Execute       set_default_model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       bind -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.081 seconds; current allocated memory: 204.738 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.bind.adb -f 
+INFO-FLOW: Finish binding yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'yuv_scale' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model yuv_scale 
+Execute       schedule -model yuv_scale 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.078 seconds; current allocated memory: 205.184 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.sched.adb -f 
+INFO-FLOW: Finish scheduling yuv_scale.
+Execute       set_default_model yuv_scale 
+Execute       bind -model yuv_scale 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.083 seconds; current allocated memory: 205.305 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.bind.adb -f 
+INFO-FLOW: Finish binding yuv_scale.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       schedule -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln127_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln126_1) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=mul_ln126) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 7, loop 'YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y'
+INFO: [SCHED 204-11] Finished scheduling.
+Command       schedule done; 0.174 sec.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.215 seconds; current allocated memory: 205.980 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.sched.adb -f 
+INFO-FLOW: Finish scheduling yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.
+Execute       set_default_model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       bind -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.116 seconds; current allocated memory: 206.117 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.bind.adb -f 
+INFO-FLOW: Finish binding yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'yuv2rgb' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model yuv2rgb 
+Execute       schedule -model yuv2rgb 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.094 seconds; current allocated memory: 206.312 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.sched.adb -f 
+INFO-FLOW: Finish scheduling yuv2rgb.
+Execute       set_default_model yuv2rgb 
+Execute       bind -model yuv2rgb 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.08 seconds; current allocated memory: 206.645 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.bind.adb -f 
+INFO-FLOW: Finish binding yuv2rgb.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'yuv_filter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       set_default_model yuv_filter 
+Execute       schedule -model yuv_filter 
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.091 seconds; current allocated memory: 207.070 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.verbose.sched.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.sched.adb -f 
+INFO-FLOW: Finish scheduling yuv_filter.
+Execute       set_default_model yuv_filter 
+Execute       bind -model yuv_filter 
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.114 seconds; current allocated memory: 207.422 MB.
+Execute       syn_report -verbosereport -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.verbose.bind.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.bind.adb -f 
+INFO-FLOW: Finish binding yuv_filter.
+Execute       get_model_list yuv_filter -filter all-wo-channel 
+INFO-FLOW: Preprocessing for RTLGen ...
+Execute       rtl_gen_preprocess entry_proc 
+Execute       rtl_gen_preprocess rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       rtl_gen_preprocess rgb2yuv 
+Execute       rtl_gen_preprocess yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       rtl_gen_preprocess yuv_scale 
+Execute       rtl_gen_preprocess yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       rtl_gen_preprocess yuv2rgb 
+Execute       rtl_gen_preprocess yuv_filter 
+INFO-FLOW: Model list for RTL generation: entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model entry_proc -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.compgen.tcl 
+INFO: [RTGEN 206-100] Finished creating RTL model for 'entry_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.091 seconds; current allocated memory: 208.848 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl entry_proc -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_entry_proc 
+Execute       gen_rtl entry_proc -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_entry_proc 
+Execute       syn_report -csynth -model entry_proc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/entry_proc_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model entry_proc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/entry_proc_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model entry_proc -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model entry_proc -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.adb 
+Execute       db_write -model entry_proc -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info entry_proc -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' pipeline 'RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_5ns_8ns_13_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_7ns_8ns_15_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_7s_8ns_15_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_8s_15s_16_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8ns_8s_16s_16_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.164 seconds; current allocated memory: 211.637 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       gen_rtl rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+Execute       syn_report -csynth -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.adb 
+Execute       db_write -model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'rgb2yuv' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model rgb2yuv -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.compgen.tcl 
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_16ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'rgb2yuv'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.34 seconds; current allocated memory: 214.055 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl rgb2yuv -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_rgb2yuv 
+Execute       gen_rtl rgb2yuv -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_rgb2yuv 
+Execute       syn_report -csynth -model rgb2yuv -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/rgb2yuv_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model rgb2yuv -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/rgb2yuv_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model rgb2yuv -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model rgb2yuv -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.adb 
+Execute       db_write -model rgb2yuv -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info rgb2yuv -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' pipeline 'YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_8ns_8ns_15_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.153 seconds; current allocated memory: 214.941 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       gen_rtl yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+Execute       syn_report -csynth -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.adb 
+Execute       db_write -model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'yuv_scale' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model yuv_scale -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.compgen.tcl 
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_16ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'yuv_scale'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.174 seconds; current allocated memory: 216.223 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl yuv_scale -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_yuv_scale 
+Execute       gen_rtl yuv_scale -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_yuv_scale 
+Execute       syn_report -csynth -model yuv_scale -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_scale_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model yuv_scale -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_scale_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model yuv_scale -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model yuv_scale -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.adb 
+Execute       db_write -model yuv_scale -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info yuv_scale -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.compgen.tcl 
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' pipeline 'YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_8s_17s_17_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_8s_9ns_18s_18_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_9s_9ns_8ns_18_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_8s_9s_17_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.176 seconds; current allocated memory: 217.707 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       gen_rtl yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+Execute       syn_report -csynth -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.adb 
+Execute       db_write -model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'yuv2rgb' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model yuv2rgb -top_prefix yuv_filter_ -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.compgen.tcl 
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_16ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'yuv2rgb'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.305 seconds; current allocated memory: 219.840 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl yuv2rgb -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter_yuv2rgb 
+Execute       gen_rtl yuv2rgb -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter_yuv2rgb 
+Execute       syn_report -csynth -model yuv2rgb -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv2rgb_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model yuv2rgb -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv2rgb_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model yuv2rgb -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model yuv2rgb -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.adb 
+Execute       db_write -model yuv2rgb -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info yuv2rgb -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'yuv_filter' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+Execute       create_rtl_model yuv_filter -top_prefix  -sub_prefix yuv_filter_ -mg_file D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.compgen.tcl 
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/in_channels_ch1' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/in_channels_ch2' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/in_channels_ch3' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/in_width' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/in_height' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/out_channels_ch1' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/out_channels_ch2' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/out_channels_ch3' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/out_width' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/out_height' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/Y_scale' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/U_scale' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'yuv_filter/V_scale' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'yuv_filter' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'yuv_filter'.
+INFO: [RTMG 210-285] Implementing FIFO 'Y_scale_c_U(yuv_filter_fifo_w8_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'U_scale_c_U(yuv_filter_fifo_w8_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'V_scale_c_U(yuv_filter_fifo_w8_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'p_yuv_channels_ch1_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_yuv_channels_ch2_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_yuv_channels_ch3_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_yuv_width_U(yuv_filter_fifo_w16_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'p_yuv_height_U(yuv_filter_fifo_w16_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'p_scale_channels_ch1_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_scale_channels_ch2_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_scale_channels_ch3_U(yuv_filter_fifo_w8_d2457600_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 'p_scale_width_U(yuv_filter_fifo_w16_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'p_scale_height_U(yuv_filter_fifo_w16_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_yuv_scale_U0_U(yuv_filter_start_for_yuv_scale_U0)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_yuv2rgb_U0_U(yuv_filter_start_for_yuv2rgb_U0)' using Shift Registers.
+Command       create_rtl_model done; 0.344 sec.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.467 seconds; current allocated memory: 221.582 MB.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       gen_rtl yuv_filter -istop -style xilinx -f -lang vhdl -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/vhdl/yuv_filter 
+Execute       gen_rtl yuv_filter -istop -style xilinx -f -lang vlog -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/verilog/yuv_filter 
+Execute       syn_report -csynth -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_filter_csynth.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -rtlxml -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/yuv_filter_csynth.xml 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -verbosereport -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.verbose.rpt 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       db_write -model yuv_filter -f -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.adb 
+Execute       db_write -model yuv_filter -bindview -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/design.bindinfo.xml 
+Execute       gen_tb_info yuv_filter -p D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter 
+Execute       export_constraint_db -f -tool general -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+Execute       syn_report -designview -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.design.xml 
+Command       syn_report done; 0.14 sec.
+Execute       syn_report -csynthDesign -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/csynth.rpt -MHOut D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/kernel_module_hierarchy.tcl 
+Execute         list_part -family xc7z020-clg400-1 
+Execute           ap_family_info -name xc7z020-clg400-1 -data names 
+Execute           ap_part_info -quiet -name xc7z020-clg400-1 -data family 
+Execute       syn_report -wcfg -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter_dataflow_ana.wcfg 
+Execute       syn_report -protoinst -model yuv_filter -o D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.protoinst 
+Execute       sc_get_clocks yuv_filter 
+Execute       sc_get_portdomain yuv_filter 
+INFO-FLOW: Model list for RTL component generation: entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO-FLOW: Handling components in module [entry_proc] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.compgen.tcl 
+INFO-FLOW: Handling components in module [rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.compgen.tcl 
+INFO-FLOW: Found component yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8ns_8s_15s_16_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8ns_8s_15s_16_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8ns_8s_16s_16_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8ns_8s_16s_16_4_1
+INFO-FLOW: Found component yuv_filter_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [rgb2yuv] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.compgen.tcl 
+INFO-FLOW: Found component yuv_filter_mul_16ns_16ns_32_1_1.
+INFO-FLOW: Append model yuv_filter_mul_16ns_16ns_32_1_1
+INFO-FLOW: Handling components in module [yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.compgen.tcl 
+INFO-FLOW: Found component yuv_filter_mul_8ns_8ns_15_1_1.
+INFO-FLOW: Append model yuv_filter_mul_8ns_8ns_15_1_1
+INFO-FLOW: Found component yuv_filter_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [yuv_scale] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.compgen.tcl 
+INFO-FLOW: Handling components in module [yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.compgen.tcl 
+INFO-FLOW: Found component yuv_filter_mul_8s_9s_17_1_1.
+INFO-FLOW: Append model yuv_filter_mul_8s_9s_17_1_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8s_8s_17s_17_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8s_8s_17s_17_4_1
+INFO-FLOW: Found component yuv_filter_mac_muladd_8s_9ns_18s_18_4_1.
+INFO-FLOW: Append model yuv_filter_mac_muladd_8s_9ns_18s_18_4_1
+INFO-FLOW: Found component yuv_filter_flow_control_loop_pipe_sequential_init.
+INFO-FLOW: Append model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: Handling components in module [yuv2rgb] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.compgen.tcl 
+INFO-FLOW: Handling components in module [yuv_filter] ... 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.compgen.tcl 
+INFO-FLOW: Found component yuv_filter_fifo_w8_d3_S.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: Found component yuv_filter_fifo_w8_d3_S.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: Found component yuv_filter_fifo_w8_d3_S.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w16_d2_S.
+INFO-FLOW: Append model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: Found component yuv_filter_fifo_w16_d2_S.
+INFO-FLOW: Append model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w8_d2457600_A.
+INFO-FLOW: Append model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: Found component yuv_filter_fifo_w16_d2_S.
+INFO-FLOW: Append model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: Found component yuv_filter_fifo_w16_d2_S.
+INFO-FLOW: Append model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: Found component yuv_filter_start_for_yuv_scale_U0.
+INFO-FLOW: Append model yuv_filter_start_for_yuv_scale_U0
+INFO-FLOW: Found component yuv_filter_start_for_yuv2rgb_U0.
+INFO-FLOW: Append model yuv_filter_start_for_yuv2rgb_U0
+INFO-FLOW: Append model entry_proc
+INFO-FLOW: Append model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y
+INFO-FLOW: Append model rgb2yuv
+INFO-FLOW: Append model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y
+INFO-FLOW: Append model yuv_scale
+INFO-FLOW: Append model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y
+INFO-FLOW: Append model yuv2rgb
+INFO-FLOW: Append model yuv_filter
+INFO-FLOW: Generating RTL model list ...
+INFO-FLOW: All models in this session: yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1 yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1 yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1 yuv_filter_mac_muladd_8ns_8s_15s_16_4_1 yuv_filter_mac_muladd_8ns_8s_16s_16_4_1 yuv_filter_flow_control_loop_pipe_sequential_init yuv_filter_mul_16ns_16ns_32_1_1 yuv_filter_mul_8ns_8ns_15_1_1 yuv_filter_flow_control_loop_pipe_sequential_init yuv_filter_mul_8s_9s_17_1_1 yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1 yuv_filter_mac_muladd_8s_8s_17s_17_4_1 yuv_filter_mac_muladd_8s_9ns_18s_18_4_1 yuv_filter_flow_control_loop_pipe_sequential_init yuv_filter_fifo_w8_d3_S yuv_filter_fifo_w8_d3_S yuv_filter_fifo_w8_d3_S yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w16_d2_S yuv_filter_fifo_w16_d2_S yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w8_d2457600_A yuv_filter_fifo_w16_d2_S yuv_filter_fifo_w16_d2_S yuv_filter_start_for_yuv_scale_U0 yuv_filter_start_for_yuv2rgb_U0 entry_proc rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y rgb2yuv yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv_scale yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y yuv2rgb yuv_filter
+INFO-FLOW: Generating D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/autopilot.rtl.models.txt file...
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8ns_8s_15s_16_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8ns_8s_16s_16_4_1
+INFO-FLOW: To file: write model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model yuv_filter_mul_16ns_16ns_32_1_1
+INFO-FLOW: To file: write model yuv_filter_mul_8ns_8ns_15_1_1
+INFO-FLOW: To file: write model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model yuv_filter_mul_8s_9s_17_1_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8s_8s_17s_17_4_1
+INFO-FLOW: To file: write model yuv_filter_mac_muladd_8s_9ns_18s_18_4_1
+INFO-FLOW: To file: write model yuv_filter_flow_control_loop_pipe_sequential_init
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d3_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w8_d2457600_A
+INFO-FLOW: To file: write model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: To file: write model yuv_filter_fifo_w16_d2_S
+INFO-FLOW: To file: write model yuv_filter_start_for_yuv_scale_U0
+INFO-FLOW: To file: write model yuv_filter_start_for_yuv2rgb_U0
+INFO-FLOW: To file: write model entry_proc
+INFO-FLOW: To file: write model rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y
+INFO-FLOW: To file: write model rgb2yuv
+INFO-FLOW: To file: write model yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y
+INFO-FLOW: To file: write model yuv_scale
+INFO-FLOW: To file: write model yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y
+INFO-FLOW: To file: write model yuv2rgb
+INFO-FLOW: To file: write model yuv_filter
+INFO-FLOW: Generating D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/autopilot.rtl.models.tcl file...
+INFO-FLOW: Finished generating RTL model list.
+
+
+INFO-FLOW: RTL Generation done.
+INFO-FLOW: CAS Generation done.
+INFO-FLOW: CBC Generation done.
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::auto_generate_csynth_design
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/common.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/APCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op_simcore.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/interface.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+INFO-FLOW: DBG:PUTS:   using AESL_AUTOCG::g_clock_period=10.000 (was NA)
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::generate_ip_cores gen_sim_model='1' gen_fp_models='0' gen_for_export='0' dstSCDir='' dstVhdlDir='D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/vhdl' dstVlogDir='D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/vlog' tclDir='D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db' modelList='yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1
+yuv_filter_mac_muladd_8ns_8s_15s_16_4_1
+yuv_filter_mac_muladd_8ns_8s_16s_16_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_16ns_16ns_32_1_1
+yuv_filter_mul_8ns_8ns_15_1_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_8s_9s_17_1_1
+yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1
+yuv_filter_mac_muladd_8s_8s_17s_17_4_1
+yuv_filter_mac_muladd_8s_9ns_18s_18_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_start_for_yuv_scale_U0
+yuv_filter_start_for_yuv2rgb_U0
+entry_proc
+rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y
+rgb2yuv
+yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y
+yuv_scale
+yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y
+yuv2rgb
+yuv_filter
+' expOnly='0'
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.compgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.compgen.tcl 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Command       ap_source done; 0.178 sec.
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.compgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.compgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.compgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.compgen.tcl 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute         ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute         ap_part_info -name xc7z020-clg400-1 -data info 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.compgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.compgen.tcl 
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.042 seconds; current allocated memory: 226.891 MB.
+INFO-FLOW: DBG:PROC: ::HLSREPORTS::create_csynth_xml bind_info_var='bind_info' RtlSubPrefix='yuv_filter_' outfile=''
+INFO-FLOW: Running: create_csynth_xml read xml data
+INFO-FLOW: Done: create_csynth_xml read xml data time: 0 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml bind info
+INFO-FLOW: No bind nodes found for module_name entry_proc
+INFO-FLOW: Done: create_csynth_xml bind info time: 0 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml config info
+INFO-FLOW: Done: create_csynth_xml config info time: 0.3 seconds per iteration
+INFO-FLOW: Running: create_csynth_xml write xml
+INFO-FLOW: Done: create_csynth_xml write xml time: 0 seconds per iteration
+INFO-FLOW: DBG:PUTS:      create_csynth_xml wrote csynth_xml=D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/syn/report/csynth.xml
+INFO-FLOW: DBG:PROC: ::AP::DESIGN_DATA::generate_json generate_bd_files='0' generate_xo_files='0' modelList='yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1
+yuv_filter_mac_muladd_8ns_8s_15s_16_4_1
+yuv_filter_mac_muladd_8ns_8s_16s_16_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_16ns_16ns_32_1_1
+yuv_filter_mul_8ns_8ns_15_1_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_8s_9s_17_1_1
+yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1
+yuv_filter_mac_muladd_8s_8s_17s_17_4_1
+yuv_filter_mac_muladd_8s_9ns_18s_18_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_start_for_yuv_scale_U0
+yuv_filter_start_for_yuv2rgb_U0
+entry_proc
+rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y
+rgb2yuv
+yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y
+yuv_scale
+yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y
+yuv2rgb
+yuv_filter
+' rtl_lang='both' bootstrap_tcl='false' outdir='' outfilename=''
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/top-io-be.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.compgen.dataonly.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute       ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute       ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+Execute       sc_get_clocks yuv_filter 
+Execute       source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PROC: ::HLSREPORTS::add_csynth_report_sections bind_info_dict='adapter_nodes {} report_dict {TOPINST yuv_filter MODULE2INSTS {yuv_filter yuv_filter rgb2yuv rgb2yuv_U0 rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72 entry_proc entry_proc_U0 yuv_scale yuv_scale_U0 yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96 yuv2rgb yuv2rgb_U0 yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72} INST2MODULE {yuv_filter yuv_filter rgb2yuv_U0 rgb2yuv grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72 rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y entry_proc_U0 entry_proc yuv_scale_U0 yuv_scale grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96 yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y yuv2rgb_U0 yuv2rgb grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72 yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y} INSTDATA {yuv_filter {DEPTH 1 CHILDREN {rgb2yuv_U0 entry_proc_U0 yuv_scale_U0 yuv2rgb_U0}} rgb2yuv_U0 {DEPTH 2 CHILDREN grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72} grp_rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y_fu_72 {DEPTH 3 CHILDREN {}} entry_proc_U0 {DEPTH 2 CHILDREN {}} yuv_scale_U0 {DEPTH 2 CHILDREN grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96} grp_yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y_fu_96 {DEPTH 3 CHILDREN {}} yuv2rgb_U0 {DEPTH 2 CHILDREN grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72} grp_yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y_fu_72 {DEPTH 3 CHILDREN {}}} MODULEDATA {rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln75_1_fu_219_p2 SOURCE yuv_filter.c:75 VARIABLE add_ln75_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln75_fu_231_p2 SOURCE yuv_filter.c:75 VARIABLE add_ln75 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_5ns_8ns_13_4_1_U9 SOURCE yuv_filter.c:83 VARIABLE mul_ln83 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln83_1_fu_360_p2 SOURCE yuv_filter.c:83 VARIABLE add_ln83_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln83_fu_370_p2 SOURCE yuv_filter.c:83 VARIABLE add_ln83 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_5ns_8ns_13_4_1_U9 SOURCE yuv_filter.c:83 VARIABLE add_ln83_4 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME out_channels_ch1_din SOURCE yuv_filter.c:83 VARIABLE Y LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_15s_16_4_1_U10 SOURCE yuv_filter.c:84 VARIABLE mul_ln84 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_7s_8ns_15_4_1_U7 SOURCE yuv_filter.c:84 VARIABLE mul_ln84_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_7s_8ns_15_4_1_U7 SOURCE yuv_filter.c:84 VARIABLE add_ln84 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_15s_16_4_1_U10 SOURCE yuv_filter.c:84 VARIABLE add_ln84_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U11 SOURCE yuv_filter.c:85 VARIABLE mul_ln85 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE sub PRAGMA {} RTLNAME sub_ln85_fu_390_p2 SOURCE yuv_filter.c:85 VARIABLE sub_ln85 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op sub}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE sub PRAGMA {} RTLNAME sub_ln85_1_fu_411_p2 SOURCE yuv_filter.c:85 VARIABLE sub_ln85_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op sub}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8ns_7ns_8ns_15_4_1_U8 SOURCE yuv_filter.c:85 VARIABLE mul_ln85_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_7ns_8ns_15_4_1_U8 SOURCE yuv_filter.c:85 VARIABLE add_ln85 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME grp_fu_567_p2 SOURCE yuv_filter.c:85 VARIABLE add_ln85_1 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8ns_8s_16s_16_4_1_U11 SOURCE yuv_filter.c:85 VARIABLE add_ln85_2 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln78_fu_298_p2 SOURCE yuv_filter.c:78 VARIABLE add_ln78 LOOP RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}}} AREA {DSP 5 BRAM 0 URAM 0}} rgb2yuv {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_16ns_16ns_32_1_1_U25 SOURCE yuv_filter.c:69 VARIABLE bound LOOP {} BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}}} AREA {DSP 6 BRAM 0 URAM 0}} yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln155_fu_159_p2 SOURCE yuv_filter.c:155 VARIABLE add_ln155 LOOP YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8ns_15_1_1_U37 SOURCE yuv_filter.c:163 VARIABLE mul_ln163 LOOP YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8ns_15_1_1_U38 SOURCE yuv_filter.c:164 VARIABLE mul_ln164 LOOP YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8ns_8ns_15_1_1_U39 SOURCE yuv_filter.c:165 VARIABLE mul_ln165 LOOP YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op mul}}} AREA {DSP 0 BRAM 0 URAM 0}} yuv_scale {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_16ns_16ns_32_1_1_U51 SOURCE yuv_filter.c:149 VARIABLE bound LOOP {} BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}}} AREA {DSP 1 BRAM 0 URAM 0}} yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y {BINDINFO {{BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln115_1_fu_223_p2 SOURCE yuv_filter.c:115 VARIABLE add_ln115_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln115_fu_282_p2 SOURCE yuv_filter.c:115 VARIABLE add_ln115 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME C_fu_238_p2 SOURCE yuv_filter.c:123 VARIABLE C LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_9s_9ns_8ns_18_4_1_U66 SOURCE yuv_filter.c:126 VARIABLE mul_ln126 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_9s_9ns_8ns_18_4_1_U66 SOURCE yuv_filter.c:126 VARIABLE add_ln126 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8s_9ns_18s_18_4_1_U68 SOURCE yuv_filter.c:126 VARIABLE mul_ln126_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8s_9ns_18s_18_4_1_U68 SOURCE yuv_filter.c:126 VARIABLE add_ln126_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_8s_9s_17_1_1_U65 SOURCE yuv_filter.c:127 VARIABLE mul_ln127 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE mul PRAGMA {} RTLNAME mac_muladd_8s_8s_17s_17_4_1_U67 SOURCE yuv_filter.c:127 VARIABLE mul_ln127_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}} {BINDTYPE op ID {} IMPL dsp48 LATENCY 3 OPTYPE add PRAGMA {} RTLNAME mac_muladd_8s_8s_17s_17_4_1_U67 SOURCE yuv_filter.c:127 VARIABLE add_ln127 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln127_1_fu_358_p2 SOURCE yuv_filter.c:127 VARIABLE add_ln127_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln128_1_fu_401_p2 SOURCE yuv_filter.c:128 VARIABLE add_ln128_1 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln128_2_fu_548_p2 SOURCE yuv_filter.c:128 VARIABLE add_ln128_2 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln128_fu_415_p2 SOURCE yuv_filter.c:128 VARIABLE add_ln128 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}} {BINDTYPE op ID {} IMPL fabric LATENCY 0 OPTYPE add PRAGMA {} RTLNAME add_ln118_fu_437_p2 SOURCE yuv_filter.c:118 VARIABLE add_ln118 LOOP YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_op add}}} AREA {DSP 3 BRAM 0 URAM 0}} yuv2rgb {BINDINFO {{BINDTYPE op ID {} IMPL auto LATENCY 0 OPTYPE mul PRAGMA {} RTLNAME mul_16ns_16ns_32_1_1_U81 SOURCE yuv_filter.c:109 VARIABLE bound LOOP {} BUNDLEDNAME {} DSP 1 BRAM 0 URAM 0 DISPNAME {bind_op mul}}} AREA {DSP 4 BRAM 0 URAM 0}} yuv_filter {BINDINFO {{BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_scale_height_U SOURCE yuv_filter.c:44 VARIABLE p_scale_height LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_scale_width_U SOURCE yuv_filter.c:44 VARIABLE p_scale_width LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_yuv_height_U SOURCE yuv_filter.c:43 VARIABLE p_yuv_height LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_yuv_width_U SOURCE yuv_filter.c:43 VARIABLE p_yuv_width LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME V_scale_c_U SOURCE D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl:8 VARIABLE V_scale_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME U_scale_c_U SOURCE D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl:8 VARIABLE U_scale_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL srl LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME Y_scale_c_U SOURCE D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/directives.tcl:8 VARIABLE Y_scale_c LOOP {} BUNDLEDNAME {} DSP 0 BRAM 0 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_yuv_channels_ch1_U SOURCE yuv_filter.c:43 VARIABLE p_yuv_channels_ch1 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_yuv_channels_ch2_U SOURCE yuv_filter.c:43 VARIABLE p_yuv_channels_ch2 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_yuv_channels_ch3_U SOURCE yuv_filter.c:43 VARIABLE p_yuv_channels_ch3 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_scale_channels_ch1_U SOURCE yuv_filter.c:44 VARIABLE p_scale_channels_ch1 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_scale_channels_ch2_U SOURCE yuv_filter.c:44 VARIABLE p_scale_channels_ch2 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}} {BINDTYPE storage ID {} IMPL memory LATENCY 0 OPTYPE fifo PRAGMA {} RTLNAME p_scale_channels_ch3_U SOURCE yuv_filter.c:44 VARIABLE p_scale_channels_ch3 LOOP {} BUNDLEDNAME {} DSP 0 BRAM 2048 URAM 0 DISPNAME {bind_storage fifo}}} AREA {DSP 11 BRAM 12288 URAM 0}} entry_proc {AREA {DSP 0 BRAM 0 URAM 0}}}}'
+INFO-FLOW: DBG:PUTS:      update_csynth_reports json2rpt_hw_sw_interfaces
+INFO-FLOW: Running: gen_csynth_sec_pragma
+INFO-FLOW: Done: gen_csynth_sec_pragma time: 0 seconds per iteration
+INFO-FLOW: DBG:PUTS:      update_csynth_reports wrote xml
+INFO-FLOW: DBG:PUTS:      update_csynth_reports appended to csynth rpt file
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.097 seconds; current allocated memory: 234.781 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for yuv_filter.
+INFO: [VLOG 209-307] Generating Verilog RTL for yuv_filter.
+Execute       syn_report -model yuv_filter -printsummary 
+INFO: [HLS 200-789] **** Estimated Fmax: 137.53 MHz
+Command     autosyn done; 5.984 sec.
+Command   csynth_design done; 10.101 sec.
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 3 seconds. CPU system time: 1 seconds. Elapsed time: 10.101 seconds; current allocated memory: 127.391 MB.
+Command ap_source done; 11.085 sec.
+Execute cleanup_all 
+INFO-FLOW: Workspace D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2 opened at Tue Mar 10 12:04:34 +0530 2026
+Execute     ap_set_clock -name default -period 10 -default=false 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+Execute     set_part xc7z020-clg400-1 
+Execute       create_platform xc7z020-clg400-1 -board  
+DBG:HLSDevice: Trying to load device library: D:/amd/Vitis_HLS/2023.1\lib\win64.o\xv_hlsvwrap.dll
+DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: D:/amd/Vivado/2023.1/data/parts/arch.xml
+DBG:HLSDevice: init success
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+Command       create_platform done; 1.584 sec.
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute           source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+Command       ap_source done; 0.161 sec.
+Execute       ap_part_info -name xc7z020-clg400-1 -data info 
+Execute       config_compile -quiet -complex-mul-dsp=0 
+Command     set_part done; 1.768 sec.
+Execute     send_msg_by_id INFO @200-1505@%s%s  vivado 
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Execute     send_msg_by_id INFO @200-1464@%s config_dataflow -default_channel=fifo 
+INFO: [HLS 200-1464] Running solution command: config_dataflow -default_channel=fifo
+Execute     config_dataflow -default_channel=fifo 
+INFO: [XFORM 203-701] Set the default channel type in dataflow to FIFO.
+Execute     send_msg_by_id INFO @200-1464@%s config_export -format=ip_catalog 
+INFO: [HLS 200-1464] Running solution command: config_export -format=ip_catalog
+Execute     config_export -format=ip_catalog 
+Execute     send_msg_by_id INFO @200-1464@%s config_export -rtl=verilog 
+INFO: [HLS 200-1464] Running solution command: config_export -rtl=verilog
+Execute     config_export -rtl=verilog 
+Execute     send_msg_by_id INFO @200-1464@%s config_export -vivado_clock=10 
+INFO: [HLS 200-1464] Running solution command: config_export -vivado_clock=10
+Execute     config_export -vivado_clock=10 
+Command   open_solution done; 1.903 sec.
+Execute   set_part xc7z020-clg400-1 
+INFO: [HLS 200-1510] Running: set_part xc7z020-clg400-1 
+Execute     create_platform xc7z020-clg400-1 -board  
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info 
+Execute     config_compile -quiet -complex-mul-dsp=0 
+Command   set_part done; 0.116 sec.
+Execute   create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+Execute   config_dataflow -default_channel fifo 
+INFO: [HLS 200-1510] Running: config_dataflow -default_channel fifo 
+INFO: [XFORM 203-701] Set the default channel type in dataflow to FIFO.
+Execute   config_export -format ip_catalog -rtl verilog -vivado_clock 10 
+INFO: [HLS 200-1510] Running: config_export -format ip_catalog -rtl verilog -vivado_clock 10 
+Execute   source ./yuv_filter.prj/solution2/directives.tcl 
+INFO: [HLS 200-1510] Running: source ./yuv_filter.prj/solution2/directives.tcl
+Execute     set_directive_top -name yuv_filter yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_top -name yuv_filter yuv_filter 
+Execute     set_directive_dataflow yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_dataflow yuv_filter 
+Execute     set_directive_inline -off yuv_filter 
+INFO: [HLS 200-1510] Running: set_directive_inline -off yuv_filter 
+Execute   export_design -flow syn -rtl verilog -format ip_catalog 
+INFO: [HLS 200-1510] Running: export_design -flow syn -rtl verilog -format ip_catalog 
+Execute     config_export -flow=syn -format=ip_catalog -rtl=verilog 
+INFO-FLOW: DBG:PUTS: export_design_wrap: -format ip_catalog -flow syn -rtl verilog
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS:   auto_impl: pack: -export -rtl verilog
+INFO-FLOW: DBG:PROC: ::AESL_AUTOIMPL::auto_impl args='-export -rtl verilog'
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+INFO-FLOW: DBG:PUTS: automg_wrap -export -pcore_version 1.00.a -rtl vlog -tool Vivado -impltomg_flag
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::auto_generate args='-export -pcore_version 1.00.a -rtl vlog -tool Vivado -impltomg_flag'
+INFO-FLOW: DBG:PUTS:     auto_generate -export -pcore_version 1.00.a -rtl vlog -tool Vivado -impltomg_flag
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/common.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/APCoreGen.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op_simcore.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/interface.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+INFO-FLOW: DBG:PUTS:   using AESL_AUTOCG::g_clock_period=10.000 (was NA)
+INFO-FLOW: DBG:PUTS:       initCTypeInfo top_module=yuv_filter xml_exists=0
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+INFO-FLOW: DBG:PUTS:       cosim_export_main adding deadlock detection to yuv_filter
+INFO-FLOW: DBG:PUTS: Skipping loadAnalyze_DB, #g_database=13
+INFO-FLOW: DBG:PUTS:       generate_json generate_bd_files=0 generate_xo_files=false #modelList=37 #gSsdmPorts=0
+INFO-FLOW: DBG:PROC: ::AP::DESIGN_DATA::generate_json generate_bd_files='0' generate_xo_files='false' modelList='yuv_filter_mac_muladd_8ns_7s_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_7ns_8ns_15_4_1
+yuv_filter_mac_muladd_8ns_5ns_8ns_13_4_1
+yuv_filter_mac_muladd_8ns_8s_15s_16_4_1
+yuv_filter_mac_muladd_8ns_8s_16s_16_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_16ns_16ns_32_1_1
+yuv_filter_mul_8ns_8ns_15_1_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_mul_8s_9s_17_1_1
+yuv_filter_mac_muladd_9s_9ns_8ns_18_4_1
+yuv_filter_mac_muladd_8s_8s_17s_17_4_1
+yuv_filter_mac_muladd_8s_9ns_18s_18_4_1
+yuv_filter_flow_control_loop_pipe_sequential_init
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d3_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w8_d2457600_A
+yuv_filter_fifo_w16_d2_S
+yuv_filter_fifo_w16_d2_S
+yuv_filter_start_for_yuv_scale_U0
+yuv_filter_start_for_yuv2rgb_U0
+entry_proc
+rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y
+rgb2yuv
+yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y
+yuv_scale
+yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y
+yuv2rgb
+yuv_filter
+' rtl_lang='vlog' bootstrap_tcl='false' outdir='' outfilename=''
+Execute     source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/yaml/huddle.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/yaml/json2huddle.tcl 
+Execute       source D:/amd/Vitis_HLS/2023.1/tps/tcl/tcllib1.11.1/try/try.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/top-io-be.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.compgen.dataonly.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/entry_proc.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv_Pipeline_RGB2YUV_LOOP_X_RGB2YUV_LOOP_Y.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/rgb2yuv.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale_Pipeline_YUV_SCALE_LOOP_X_YUV_SCALE_LOOP_Y.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_scale.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb_Pipeline_YUV2RGB_LOOP_X_YUV2RGB_LOOP_Y.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv2rgb.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+Execute     sc_get_clocks yuv_filter 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+INFO-FLOW: DBG:PUTS:       cosim_export_main adding deadlock detection to yuv_filter
+INFO-FLOW: DBG:PUTS:       generate_ip_script #gSsdmPorts=0 g_lang=vlog is_sdaccel=false is_sdsoc=true xo_file=
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS:       generate_top_info
+INFO-FLOW: DBG:PUTS:       prepArgInfo -> loadAnalyze_DB top_module=yuv_filter
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.rtl_wrap.cfg.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+INFO-FLOW: DBG:PUTS:       generate_syn_sh
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS:       generate_imp_constraints
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+INFO-FLOW: DBG:PUTS:       delete-temp-dirs (skipped for debug)
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/common.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/APCoreGen.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op_simcore.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/interface.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+INFO-FLOW: DBG:PUTS:     IP package: exec D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/ip/pack.bat
+INFO-FLOW: DBG:PUTS:     IP package: success D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/ip/pack.bat
+INFO-FLOW: DBG:PUTS:   auto_impl: eval: -flow syn -rtl verilog
+INFO-FLOW: DBG:PROC: ::AESL_AUTOIMPL::auto_impl args='-flow syn -rtl verilog'
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO: [IMPL 213-8] Starting RTL evaluation using Vivado ...
+INFO-FLOW: DBG:PUTS: automg_wrap -rtl vlog -tool Vivado -impltomg_flag
+INFO-FLOW: DBG:PROC: ::AESL_AUTOMG::auto_generate args='-rtl vlog -tool Vivado -impltomg_flag'
+INFO-FLOW: DBG:PUTS:     auto_generate -rtl vlog -tool Vivado -impltomg_flag
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/common.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/APCoreGen.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op_simcore.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/interface.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+INFO-FLOW: DBG:PUTS:       generate_syn_sh
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+INFO-FLOW: DBG:PUTS:       generate_imp_constraints
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.constraint.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/yuv_filter.tbgen.tcl 
+INFO-FLOW: DBG:PUTS:       delete-temp-dirs (skipped for debug)
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+INFO-FLOW: DBG:PUTS: read_platform_lib D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/common.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/APCoreGen.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/op_simcore.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/generic/autopilot/interface.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/common/xilinx.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/plb46.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/axi4.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/nativeAXI4.gen 
+Execute         source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/saxilite.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/scripts/xilinxcoregen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/interface/XilEDKCoreGen.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/dds_compiler.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/util.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfft.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/ip/xfir.gen 
+Execute       source D:/amd/Vitis_HLS/2023.1/common/technology/xilinx/DSP48/dsp48.gen 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/autopilot.rtl.models.tcl 
+Execute     source D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/.autopilot/db/global.setting.tcl 
+Execute     ap_part_info -name xc7z020-clg400-1 -data names -quiet 
+Execute     ap_part_info -name xc7z020-clg400-1 -data info -quiet 
+INFO-FLOW: DBG:PUTS: debug_in_auto_impl: vlog syn exec D:/amd/Vitis_HLS/2023.1/lab2/yuv_filter.prj/solution2/impl/verilog/implsyn.bat
+Execute     send_msg_by_id ERROR @200-478@%s%s vivado  
+ERROR: [HLS 200-478] vivado returned an error 
+INFO-FLOW: DBG:PUTS: auto_impl caught error 
+Caught error from vivado 
+    while executing
+"error "Caught error from $::AESL_AUTOIMPL::g_tool $err""
+    (procedure "::AESL_AUTOIMPL::auto_impl" line 620)
+    invoked from within
+"::AESL_AUTOIMPL::auto_impl {*}$args"
+INFO-FLOW: Caught error in export_design: 
+    while executing
+"auto_impl_catch $gStartDir {*}$auto_impl_eval_args"
+    (procedure "::AESL_AUTOIMPL::export_design_wrap" line 104)
+    invoked from within
+"::AESL_AUTOIMPL::export_design_wrap {*}$args"
+    (procedure "ap_internal_export_design" line 112)
+    invoked from within
+"ap_internal_export_design "
+Command   export_design done; error code: 2; 91.28 sec.
+INFO: [HLS 200-111] Finished Command export_design CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 91.28 seconds; current allocated memory: 9.855 MB.
+Command ap_source done; error code: 1; 93.437 sec.
+Execute cleanup_all 
